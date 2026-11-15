@@ -3,8 +3,8 @@ title: Agentic Code Review
 type: concept
 tags: [ai, agents, code-review, verification, software-engineering]
 created: 2026-06-16
-updated: 2026-11-09
-sources: [Agentic Code Review.md, aom-fable-elysia-2-audit.md, bun-in-rust.md, dhh-ai-programming-setup-lex-clips.md, claude-codes-new-intent-md-rob-shocks.md, dillon-mulroy-ships-production-code-he-didnt-write.md, ai-native-sdlc-playbook.md, engineering-the-harness-thoughtworks.md, your-coding-agents-made-you-a-manager-osmani.md]
+updated: 2026-11-15
+sources: [Agentic Code Review.md, aom-fable-elysia-2-audit.md, bun-in-rust.md, dhh-ai-programming-setup-lex-clips.md, claude-codes-new-intent-md-rob-shocks.md, dillon-mulroy-ships-production-code-he-didnt-write.md, ai-native-sdlc-playbook.md, engineering-the-harness-thoughtworks.md, your-coding-agents-made-you-a-manager-osmani.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Agentic Code Review / การ review โค้ดในยุค agent
@@ -123,6 +123,18 @@ Agentic code review = **risk tier + evidence intake + deterministic gates + hete
 
 ถ้าขาด risk tier จะ review หนักเกินในงานเล็กและเบาเกินในงานใหญ่. ถ้าขาด evidence intake reviewer ต้องกู้ intent เอง. ถ้าขาด deterministic gate agent จะ optimize เขียวแทน optimize ถูก. ถ้าขาด AI sensor คนจะจมใน volume. ถ้าขาด human ownership ไม่มีใครรับผิดชอบตอน production พัง.
 
+## Lauren Tan: ตัดหมวดของ review ทิ้งจนแทบไม่เหลือ
+
+[[lauren-tan|Lauren Tan]] (engineer ทีม [[grok-bot|Grok Bot]]) เล่าใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่าทีมเธอไม่ได้ทำให้ review เร็วขึ้น แต่ทำให้มีของต้อง review น้อยลง ทุกครั้งที่ต้องทัก agent ทีมจะเปลี่ยนเรื่องนั้นเป็น lint rule หรือออกแบบ API ใหม่จนเรื่องนั้นเกิดไม่ได้ (ดู [[agent-trust-pyramid]]) แต่ละข้อคือ "one less thing that we need to review"
+
+ที่เหลือของ review คือดู verification artifact เช่น video, screenshot, diagram, statechart และผล [[formal-verification]] แทนการอ่าน diff (ดู [[runtime-verification]]) ทุกครั้งที่ตัด release ทีมยังให้ agent fuzz ทั้งแอป เจอ bug ก็เปิด PR แก้แล้ว auto-merge เอง
+
+ตัวเลขที่เธออ้างบนเวทีคือทีมส่ง 11,000 PR ในหนึ่งเดือน revert ราว 0.5% และ "most product code that we land no longer really requires deep human review" (product code ส่วนใหญ่ไม่ต้องให้คน review ลึก ๆ แล้ว)
+
+เคสนี้ไปไกลกว่า risk tier ในหน้านี้ เพราะไม่ได้บอกว่า PR แบบไหนยังต้องให้คนดู และไม่ได้บอกว่ามีคนสุ่มตรวจ PR ที่ auto-merge ไหม ตรงนี้ขัดกับ [[mario-zechner|Mario Zechner]] ที่ให้อ่านทุกบรรทัดในงาน critical ด้วย
+
+**ได้อะไร:** อีกทางลด review load คือย้ายเกณฑ์ review ไปเป็นโค้ดทีละข้อ แทนการเพิ่ม AI reviewer หรือเพิ่มคน
+
 ## Review chain ใน playbook ของ Anthropic
 
 ก่อนถึงกรณีของ DHH, playbook ที่ [[claude-codes-new-intent-md-rob-shocks|Rob Shocks สรุป]] เพิ่มโครงรอบ PR ไว้อีกชั้น Agent ฝั่ง implement เปิด PR พร้อม diff, test และ [[artifact-chain|artifact ก่อนหน้า]] จากนั้น reviewer อีก instance ตรวจเทียบ policy กับ security rule แล้วส่ง comment กลับไปให้ agent แก้
@@ -182,6 +194,8 @@ Agentic code review = **risk tier + evidence intake + deterministic gates + hete
 แต่คนยังต้องอ่านว่าการเปลี่ยนแปลงตอบโจทย์หรือสร้างปัญหาใหม่หรือไม่ การกดผ่าน diff ใหญ่เพราะชื่อฟังก์ชันดูดีและ test ผ่าน ไม่ได้แปลว่าเข้าใจงานพอจะรับผิดชอบได้ หลักนี้เป็นส่วนหนึ่งของ [[managing-coding-agents|การมอบหมายและตรวจงานจาก agent]]
 
 ## See also
+- [[all-code-is-slop-except-mine-lauren-tan]]
+- [[runtime-verification]]
 
 - [[your-coding-agents-made-you-a-manager-osmani]]
 - [[managing-coding-agents]]

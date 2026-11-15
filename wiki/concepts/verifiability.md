@@ -3,8 +3,8 @@ title: Verifiability
 type: concept
 tags: [ai, reinforcement-learning, machine-learning, logic]
 created: 2026-04-30
-updated: 2026-04-30
-sources: [Andrej Karpathy From Vibe Coding to Agentic Engineering.md]
+updated: 2026-11-15
+sources: [Andrej Karpathy From Vibe Coding to Agentic Engineering.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Verifiability / ความสามารถในการตรวจสอบ
@@ -26,7 +26,15 @@ Karpathy แนะนำว่า หากผู้ประกอบการ�
 ## Payoff / ผลคือ
 หากเราสามารถทำสิ่งหนึ่งให้เป็นระบบที่ "ตรวจสอบได้" (Verifiable) เราจะสามารถนำพลังของ AI มาใช้แบบ Automation ได้เกือบ 100%
 
+## ยุคทองของ verification ในงานโค้ด
+
+[[lauren-tan|Lauren Tan]] (engineer ทีม [[grok-bot|Grok Bot]]) มองอีกด้านของเรื่องนี้ใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่า agent ไม่ได้แค่เก่งในงานที่ตรวจได้ แต่ยังทำให้งานตรวจถูกลงด้วย เทคนิคที่เคยแพงเกินไป เช่น [[formal-verification]] และ [[property-based-testing]] เริ่มคุ้มกับ product code ทั่วไป เธอบอกว่า token ส่วนใหญ่ของเธอไปที่ verification
+
+**ผลคือ:** ในงานโค้ด verifiability ไม่ได้เป็นคุณสมบัติตายตัวของงาน ทีมเพิ่มได้เองด้วยการลงทุนกับเครื่องตรวจ
+
 ## ดูเพิ่ม
+- [[formal-verification]]
+- [[runtime-verification]]
 - [[jagged-intelligence]]
 - [[agentic-engineering]]
 - [[andrej-karpathy]]

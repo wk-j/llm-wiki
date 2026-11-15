@@ -3,8 +3,8 @@ title: Orchestration Tax
 type: concept
 tags: [ai, agents, productivity, attention, orchestration, concurrency, bottleneck]
 created: 2026-05-29
-updated: 2026-11-09
-sources: [The Orchestration Tax.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, Agentic Code Review.md, "รู้จักกับ Loop Engineering — mikelopster transcript", techsauce-ai-brain-fry.md, l8-principals-agentic-engineering-workflow-kun-chen.md, aom-fable-elysia-2-audit.md, how-ai-became-more-expensive-than-workers-it-replaced.md, stop-building-ai-agents-old-way.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, piyalitt-codex-keynote-attention-not-token.md, bun-in-rust.md, the-new-software-lifecycle.md, dhh-ai-programming-setup-lex-clips.md, boris-cherny-cut-80-percent-claude-code-prompt.md, your-coding-agents-made-you-a-manager-osmani.md]
+updated: 2026-11-15
+sources: [The Orchestration Tax.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, Agentic Code Review.md, "รู้จักกับ Loop Engineering — mikelopster transcript", techsauce-ai-brain-fry.md, l8-principals-agentic-engineering-workflow-kun-chen.md, aom-fable-elysia-2-audit.md, how-ai-became-more-expensive-than-workers-it-replaced.md, stop-building-ai-agents-old-way.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, piyalitt-codex-keynote-attention-not-token.md, bun-in-rust.md, the-new-software-lifecycle.md, dhh-ai-programming-setup-lex-clips.md, boris-cherny-cut-80-percent-claude-code-prompt.md, your-coding-agents-made-you-a-manager-osmani.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Orchestration Tax / ภาษีค่าควบคุมวง
@@ -123,6 +123,7 @@ failure mode ที่อันตรายที่สุดคือมัน�
 - [[mikelopster-loop-engineering]] — หลัก feedback gate: loop ที่ไม่มี scorer ชัดจะเพิ่มงานค้างให้คนตรวจ ไม่ได้เพิ่ม throughput จริง
 - [[the-new-software-lifecycle]] เพิ่มมุมต้นทุนรวม: model routing กับ context policy ลดค่า inference ได้ แต่ถ้า implementation เร็วขึ้นโดย verification ไม่โตตาม งานจะไปกองหน้าคน review อยู่ดี. ค่า token จึงเป็นเพียงส่วนหนึ่งของภาษี; rework, security cleanup และเวลาทำความเข้าใจ code ที่ agent สร้างก็ต้องนับด้วย
 - [[boris-cherny-cut-80-percent-claude-code-prompt]] เพิ่ม claim scale หลักพัน แต่ยังไม่มีข้อมูล acceptance/review/cost จึงเป็นโจทย์วัดผล ไม่ใช่หลักฐานว่าภาษีหายไป
+- [[all-code-is-slop-except-mine-lauren-tan]] เสนอวิธีจ่ายภาษีอีกแบบ [[lauren-tan|Lauren Tan]] ไม่ได้เพิ่ม attention ให้คน แต่ลดสิ่งที่ต้องใช้ attention โดยเปลี่ยนเกณฑ์ review เป็น lint rule หรือ API design ทีละข้อ จน PR ส่วนใหญ่ merge ได้โดยไม่ต้องให้คนอ่านลึก เธออ้างว่าทีมส่ง 11,000 PR ในหนึ่งเดือน revert ราว 0.5% เคสนี้ต่างจากเคสหลักพันอื่นในหน้านี้ตรงที่มีตัวเลข revert ให้ดู แต่ยังเป็นคำบอกเล่าบนเวที ไม่ได้บอกนิยาม revert หรือเวลาที่คนใช้ดู verification artifact
 
 ## DHH: หลายงานช่วยให้เกิด flow แต่มีเพดานส่วนตัว
 
@@ -186,3 +187,4 @@ DHH เองก็ย้ำว่าจำนวนบรรทัดบอก�
 - [[piyalitt-codex-keynote-attention-not-token]]
 - [[dhh-ai-programming-setup-lex-clips]]
 - [[dhh]]
+- [[all-code-is-slop-except-mine-lauren-tan]]

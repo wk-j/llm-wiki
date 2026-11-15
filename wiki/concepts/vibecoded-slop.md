@@ -3,8 +3,8 @@ title: Vibecoded Slop
 type: concept
 tags: [software-quality, ai, critique]
 created: 2026-04-28
-updated: 2026-07-03
-sources: [maggie-appleton-collaborative-ai-engineering.md, building-pi-world-of-slop.md, eternal-sloptember.md]
+updated: 2026-11-15
+sources: [maggie-appleton-collaborative-ai-engineering.md, building-pi-world-of-slop.md, eternal-sloptember.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Vibecoded Slop / ขยะที่สร้างด้วยความรู้สึก (โดยไร้การออกแบบ)
@@ -30,7 +30,10 @@ sources: [maggie-appleton-collaborative-ai-engineering.md, building-pi-world-of-
 
 [[eternal-sloptember|The Eternal Sloptember]] เสริมมุมที่แข็งกว่า: agent ไม่ได้แค่ผลิต slop เพราะคนใช้ไม่ review แต่เพราะ output ของมันเป็น statistical mimicry ของ programming. ยิ่ง model เก่งขึ้น slop จะยิ่งดูเรียบร้อยขึ้น จน proxy เดิมอย่าง syntax, grammar, และ structure หลอกคนได้ง่ายขึ้น
 
+[[lauren-tan|Lauren Tan]] (engineer ทีม [[grok-bot|Grok Bot]]) เสนอทางออกอีกทางใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่าไม่ต้องอ่านทุกบรรทัด แต่ต้องลงทุนกับฐานจน PR "good by default" ทั้ง [[organic-architecture]], lint rule และ verification เธอเตือนว่าถ้า inner loop ยังผลิต slop การ automate loop นั้นก็แค่ได้ slop มากขึ้น มุมนี้ยังไม่ลงรอยกับของ Mario ข้างบน Mario พูดถึงงาน critical ส่วน Lauren พูดถึง product code ของแอป แต่ talk ไม่ได้แยก risk tier ให้เห็นชัด
+
 ## ดูเพิ่ม
+- [[organic-architecture]] — แก้ slop ที่ต้นทาง: ทำให้ codebase เป็นตัวอย่างที่ดีให้ agent ลอก
 
 - [[stop-slop-concept]] — แนวคิดคล้ายกันแต่เน้นที่สไตล์การเขียนของ AI
 - [[clanker-slop]] — คำเรียกขยะหรือ spam ที่สร้างโดย AI ในวงการ Open Source

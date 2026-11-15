@@ -1548,3 +1548,11 @@ Updated: [[your-coding-agents-made-you-a-manager-osmani]], [[managing-coding-age
 ## [2026-11-09] edit | Replace vague Thai in Addy Osmani pages
 Replaced the unclear introduction to [[addy-osmani]] with the actual activities his articles discuss, and rewrote the page's abstract metaphors as explicit actions. Rechecked the full coding-agent management article against the source and reviewed all eight related additions; clarified who runs tests, who reviews code, what work may change, and when people decide.
 Updated: [[addy-osmani]], [[your-coding-agents-made-you-a-manager-osmani]], [[managing-coding-agents]], [[agentic-code-review]], [[long-running-agents]], [[loop-engineering]], [[orchestration-tax]], index, and hotcache. Kept source qualifications and figures, and preserved separate agent-memory corrections.
+
+## [2026-11-15] ingest | All Code Is Slop (Except Mine) — Lauren Tan
+สรุป talk ของ Lauren Tan (poteto, ทีม Grok Bot) บนเวที AI Engineer เป็น [[all-code-is-slop-except-mine-lauren-tan]] แก่นคือแก้ agent ทุกครั้งให้จบที่ deterministic check หรือ API design แทนการเพิ่มกฎเป็น prose แบน comment 99% เพราะ agent ใช้เป็นที่เขียนข้ออ้าง และให้ review เหลือแค่ดู verification artifact (runtime, TLA+, Lean, PBT ด้วย Bombadil) ผู้ใช้ส่งมาแค่ URL จึงดึง metadata กับ auto-caption ด้วย yt-dlp
+
+สร้าง: [[all-code-is-slop-except-mine-lauren-tan]], [[lauren-tan]], [[grok-bot]], [[pstack]], [[organic-architecture]], [[agent-trust-pyramid]], [[runtime-verification]], [[formal-verification]]
+อัปเดต: [[harness-ratchet]], [[harness-guides-sensors]], [[agentic-code-review]], [[orchestration-tax]], [[agent-experience]], [[software-entropy]], [[property-based-testing]], [[vibecoded-slop]], [[verifiability]], [[cursor]], [[electron]]
+
+**Caveats:** ตัวเลข 3,000/11,000 PR, revert 0.5% และ performance เป็นคำบอกเล่าบนเวที; ชื่อคลิปเขียน "SpaceXSI" แต่ข่าวใช้ SpaceXAI; ค้นไม่เจอ tweet ของ Cindy (70% token ไปที่ verification); บันทึกข้อขัดแย้งกับ Mario Zechner เรื่องต้องอ่านทุกบรรทัดในงาน critical

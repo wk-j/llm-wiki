@@ -4,12 +4,12 @@ title: Hotcache
 
 # Hotcache
 
-Last updated: 2026-11-09 (clarify Addy Osmani Thai wording)
+Last updated: 2026-11-15 (ingest Lauren Tan, All Code Is Slop)
 
 Read this first each session. **Keep it under ~120 lines**: Recent activity holds the last 5 entries at 2–3 lines each, and the oldest drops off when a new one goes in. Full history lives in `wiki/log.md` and git.
 
 <!-- stats:start -->
-- **Pages:** 161 sources · 313 concepts · 289 entities · 0 analysis
+- **Pages:** 162 sources · 317 concepts · 292 entities · 0 analysis
 <!-- stats:end -->
 
 ## Working fast
@@ -27,8 +27,8 @@ Read this first each session. **Keep it under ~120 lines**: Recent activity hold
 
 Mostly AI-assisted software engineering, plus a few side clusters.
 
-- **Coding agents & harness:** harness engineering (guides/sensors, ratchet, blast-radius gates, behaviour harness), Codemode, harness vs execution environment, MCP (2026-07-28 spec, extensions), progressive disclosure, subagents, dynamic workflows, long-running agents, queues over loops / AFK agents, cloud agents, git worktrees, stacked PRs
-- **Tools & people:** Claude Code (Boris Cherny), pi (Mario Zechner, Armin Ronacher, Earendil), OpenCode (Kit Langton), Cursor, Zed/DeltaDB, Herdr/Omarchy (DHH), Codex, Jev/Typesafe AI, Matt Pocock skills
+- **Coding agents & harness:** harness engineering (guides/sensors, ratchet, agent trust pyramid, organic architecture, blast-radius gates, behaviour harness), runtime/formal verification, Codemode, harness vs execution environment, MCP (2026-07-28 spec, extensions), progressive disclosure, subagents, dynamic workflows, long-running agents, queues over loops / AFK agents, cloud agents, git worktrees, stacked PRs
+- **Tools & people:** Claude Code (Boris Cherny), pi (Mario Zechner, Armin Ronacher, Earendil), OpenCode (Kit Langton), Cursor / Grok Bot (Lauren Tan, pstack), Zed/DeltaDB, Herdr/Omarchy (DHH), Codex, Jev/Typesafe AI, Matt Pocock skills
 - **Process & role:** AI-native SDLC, intent.md / artifact chain, spec-driven development vs facts-first, agentic code review, comprehension debt, wayfinding, engineering role shift, creative ownership, AI work intensification, brain fry, adoption without comprehension
 - **Models & economics:** Fable 5, Opus 4.8 / Opus 5, GPT-5.5 / 5.6 Sol, Kimi K3, benchmarks and contamination, token economics, tokenmaxxing, open-weight models, text watermarking
 - **Side clusters:** photonics / AI data-center stocks, KOSPI liquidation, private banking, defense mechanisms, infinity / Gödel, AI and math research (proof as raw data, career value stack), procedural generation (seed/PRNG, Perlin/fractal noise, density terrain, domain warping; Minecraft, No Man's Sky, Terraria), ʻOumuamua, football (Rashford), UI styles (retro-futurism, Soviet Cosmism, glassmorphism), AI + 3D
@@ -50,8 +50,8 @@ Mostly AI-assisted software engineering, plus a few side clusters.
 
 ## Recent activity (last 5)
 
+- **2026-11-15 ingest** `[[all-code-is-slop-except-mine-lauren-tan]]` — Lauren Tan (Grok Bot, AI Engineer talk; user sent only the URL, transcript pulled with `yt-dlp`): turn every agent correction into a lint rule or API change, ban comments, review verification artifacts. New `[[organic-architecture]]`, `[[agent-trust-pyramid]]`, `[[runtime-verification]]`, `[[formal-verification]]`, `[[grok-bot]]`, `[[pstack]]`, `[[lauren-tan]]`. Open conflict: Lauren says most product code needs no deep review; Mario Zechner says read every line of critical code.
 - **2026-11-09 edit** `[[addy-osmani]]` and the coding-agent management pages clarified again: explicit actors, tools, tests, review steps, and decisions instead of vague system descriptions. Rechecked the source and preserved separate agent-memory corrections.
 - **2026-11-09 edit** `[[your-coding-agents-made-you-a-manager-osmani]]` and `[[managing-coding-agents]]` rewritten from the verified full X article in concrete Thai. Clarified eight related additions, corrected earlier-blog provenance, and preserved existing agent-memory edits.
 - **2026-11-09 ingest** `[[your-coding-agents-made-you-a-manager-osmani]]` + `[[managing-coding-agents]]` — Addy: ใช้ coding agent ทั้งวันคือการจัดการแล้ว ให้มันตรวจเอง และอย่ามอบหมายการตัดสินใจ. Updated related Addy pages; X article text retrieved via FxTwitter API (direct X returned 403).
 - **2026-11-07 ingest** `[[components-of-agent-memory-anthropic]]` + `[[agent-memory-hierarchy]]` — Four memory layers; dreaming checks notes against evidence; wiki plus search helps some cross-document tasks. Updated seven related pages; qualified wiki-vs-RAG and newer-memory-wins claims.
-- **2026-11-06 ingest** `[[introducing-gpt-6-cyber-openai]]` and `[[gpt-6-cyber]]` — OpenAI announcement plus selected system-card checks and Mozilla fix advisory. Updated OpenAI and cyber-emergence concept; benchmark scope and deployment limitations kept explicit.

@@ -3,8 +3,8 @@ title: Harness Guides & Sensors
 type: concept
 tags: [ai, agents, harness, software-engineering, feedback-loop, cybernetics]
 created: 2026-06-08
-updated: 2026-10-01
-sources: [harness-engineering-bockeler.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, Agentic Code Review.md, stop-building-ai-agents-old-way.md, jev-the-ultimate-classification-model.md, engineering-the-harness-thoughtworks.md]
+updated: 2026-11-15
+sources: [harness-engineering-bockeler.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, Agentic Code Review.md, stop-building-ai-agents-old-way.md, jev-the-ultimate-classification-model.md, engineering-the-harness-thoughtworks.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Harness Guides & Sensors / harness ที่ประกอบจาก "ตัวนำทาง" กับ "ตัวเซ็นเซอร์"
@@ -133,6 +133,8 @@ Böckeler มองว่า harness ทำตัวเหมือน **cyberne
 - [[agent-observability]] — observability เป็น sensor และ feedback surface สำหรับ run ที่ยาว: trace, cost, latency, error, artifact, และ key decision ต้องย้อนกลับเข้า loop ได้
 - [[session-mining]] — steering loop ที่ใช้ประวัติ session เพื่อเพิ่ม rule/eval/hook อย่างมีที่มา
 - [[system-one-models]] — inferential sensor แบบ typed output ที่ตั้งใจลด latency และต้นทุน โดยยังต้องวัด error กับ calibration
+- [[agent-trust-pyramid]] — [[lauren-tan|Lauren Tan]] เรียงลำดับการลงแรงในกรอบนี้: ตัวโค้ดกับ computational sensor ก่อน แล้ว verification ส่วน guide แบบ inferential (rules, skills, `AGENTS.md`) ใส่น้อยที่สุด เธอยังชี้ว่า comment ที่ agent เขียนเองคือ guide ที่ไม่มีฟัน จึงแบนเกือบหมด
+- [[organic-architecture]] — ทำให้ harnessability เป็นงานออกแบบโดยตรง: แบน API ที่ใช้ยาก แยก directory ตามขอบเขตที่ห้าม import ข้าม เพื่อให้โค้ดใหม่ที่ agent ลอกตามออกมาถูกเอง
 
 ## ปัญหาที่ยังเปิดอยู่ (จากบทความ)
 
@@ -163,3 +165,5 @@ Böckeler มองว่า harness ทำตัวเหมือน **cyberne
 - [[engineering-the-harness-thoughtworks]]
 - [[blast-radius-gates]]
 - [[silent-success-verbose-failure]]
+- [[agent-trust-pyramid]]
+- [[organic-architecture]]

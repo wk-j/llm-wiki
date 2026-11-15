@@ -3,8 +3,8 @@ title: Agent Experience (AX)
 type: concept
 tags: [ai, agents, codebase, dx, harness, software-engineering]
 created: 2026-06-21
-updated: 2026-09-06
-sources: ["Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, dhh-ai-programming-setup-lex-clips.md]
+updated: 2026-11-15
+sources: ["Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, dhh-ai-programming-setup-lex-clips.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Agent Experience (AX) / ประสบการณ์ของ agent ในโค้ดเบส
@@ -29,6 +29,12 @@ Matt ชี้ว่ามี **overlap สูง** ระหว่าง DX ท
 นี่คือเหตุผลที่ **senior dev มีค่าในยุค AI**: senior ที่เก่งรู้วิธีสร้าง DX ดี ซึ่งแปลงเป็น AX ดีโดยตรง. ส่วน junior ที่ "เป็น AI believer" ก็แค่มองปัญหาจากอีกมุม — ถ้าจับคู่ความกระตือรือร้นเข้ากับ software fundamentals นิดหน่อยก็ thrive ได้ (ดู [[strategic-vs-tactical-programming]])
 
 ของจริงที่ตามมา: อยากให้ agent ใช้ token น้อยลงและทำงานถูกขึ้น ก็ทำ codebase ให้แก้ง่าย — guardrail ชัด agent ไม่ต้องเอาหัวโขกกำแพง ใช้ model ถูก ๆ ก็พอ (ดู [[coding-harness]])
+
+### ทำไม codebase ถึงเป็น AX ที่ดีที่สุด
+
+[[lauren-tan|Lauren Tan]] (engineer ทีม [[grok-bot|Grok Bot]]) ให้เหตุผลเชิงกลไกใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่า agent สร้าง output จาก input และ codebase คือ input ก้อนใหญ่สุด agent จึงลอก pattern ที่เห็นใน repo ทั้งของดีและของเสีย เธอเรียกการออกแบบให้โค้ดใหม่งอกไปทางที่ถูกว่า [[organic-architecture]] เช่น แบน API ที่ใช้ยาก หรือแยก directory ตามขอบเขตที่ห้าม import ข้ามกัน
+
+**ผลคือ:** ลงทุนกับ AX ผ่าน codebase ได้ผลถาวรกว่าผ่าน skill เพราะ agent อ่านโค้ดทุกครั้งที่ทำงาน
 
 ## AX ของ product ภายนอก
 

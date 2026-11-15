@@ -3,8 +3,8 @@ title: Harness Ratchet
 type: concept
 tags: [ai, agents, harness, feedback-loop, software-engineering]
 created: 2026-05-10
-updated: 2026-11-09
-sources: [Agent Harness Engineering.md, ryan-lopopolo-harness-engineering.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, stop-building-ai-agents-old-way.md, engineering-the-harness-thoughtworks.md, your-coding-agents-made-you-a-manager-osmani.md]
+updated: 2026-11-15
+sources: [Agent Harness Engineering.md, ryan-lopopolo-harness-engineering.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, stop-building-ai-agents-old-way.md, engineering-the-harness-thoughtworks.md, your-coding-agents-made-you-a-manager-osmani.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Harness Ratchet / กลไกล็อกความผิดพลาดไม่ให้เกิดซ้ำ
@@ -92,6 +92,24 @@ Addy Osmani เพิ่มมุมว่า harness ทั้งชุดค�
 
 **ได้อะไร:** ratchet มีสองขั้น ขั้นแรกจด failure เป็น prose ขั้นสองเลื่อนไปเป็นตัวบังคับที่รันได้ ถ้าเข้ารหัสได้เชื่อถือได้
 
+## ข้ามขั้น prose ไปเลย: เคส Grok Bot (Lauren Tan, 2026-11)
+
+[[lauren-tan|Lauren Tan]] (engineer ทีม [[grok-bot|Grok Bot]]) เล่าใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่าทีมใช้ ratchet แบบเข้มกว่า Thoughtworks ไม่เริ่มจาก prose แต่ถามก่อนเลยว่าจะทำเป็นโค้ดได้ไหม
+
+> "every time we correct our agents, it turns into one of these deterministic checks or we think about how to categorically eliminate that problem in the code through better API design, through better architecture."
+
+(แก้ agent ทุกครั้ง ต้องกลายเป็น deterministic check หรือไม่ก็คิดว่าจะตัดปัญหานั้นทิ้งทั้งประเภทด้วย API design หรือ architecture ที่ดีกว่ายังไง)
+
+สามอย่างที่เคสนี้เพิ่มให้หน้านี้
+
+- **ฟันที่ดีที่สุดคือทำให้ปัญหาเกิดไม่ได้** เช่น แบน `useEffect` ใน product code หรือแยก directory electron main กับ renderer แล้วห้าม import ข้ามกัน (ดู [[organic-architecture]]) แบบนี้แข็งกว่า lint ที่คอยจับ
+- **error message ของ lint คือ guide ด้วย** ทีมเขียนให้บอก agent แก้ root cause ไม่ใช่แค่บอกว่าผิด
+- **prose ที่ agent เขียนเองคือช่องโหว่ของ ratchet** agent เขียน comment อธิบายว่าทำไม workaround ถึงสมเหตุสมผล แล้ว workaround ก็ลามไปทั่ว ทีมเลยแบน comment 99%
+
+Lauren บอกว่าทำไปเรื่อย ๆ จะถึงจุดที่ "there's nothing left to review" แล้วให้ agent merge PR ของตัวเองได้เกือบหมด ตัวเลขที่เธออ้างคือทีมส่ง 11,000 PR ในหนึ่งเดือน revert ราว 0.5% (คำบอกเล่าบนเวที ไม่มี dashboard ให้ดู)
+
+**ได้อะไร:** ratchet ไม่ได้แค่ลดโอกาสผิดซ้ำ ถ้าหมุนนานพอ ยังลดปริมาณงานที่คนต้อง review ด้วย ดูลำดับการเลือกชั้นที่ [[agent-trust-pyramid]]
+
 ## ข้อควรระวัง
 
 Ratchet ที่ดีควรขยับจาก failure จริง ไม่ใช่ความกลัวล่วงหน้า ถ้าเพิ่ม hook/gate มากเกินไป agent จะช้าลงและเสีย autonomy โดยไม่จำเป็น
@@ -118,3 +136,6 @@ Ratchet ที่ดีควรขยับจาก failure จริง ไ�
 - [[session-mining]]
 - [[agent-observability]]
 - [[engineering-the-harness-thoughtworks]]
+- [[all-code-is-slop-except-mine-lauren-tan]]
+- [[agent-trust-pyramid]]
+- [[organic-architecture]]

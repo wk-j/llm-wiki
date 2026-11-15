@@ -3,8 +3,8 @@ title: Property-Based Testing (PBT)
 type: concept
 tags: [testing, verification, formal-methods, software-engineering]
 created: 2026-06-11
-updated: 2026-06-11
-sources: ["Stop Writing Specs. Start Writing Facts. The Entire SDD Movement Is Already Obsolete..md"]
+updated: 2026-11-15
+sources: ["Stop Writing Specs. Start Writing Facts. The Entire SDD Movement Is Already Obsolete..md", all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Property-Based Testing (PBT) / ทดสอบด้วย "คุณสมบัติ" แทนตัวอย่าง
@@ -25,7 +25,18 @@ sources: ["Stop Writing Specs. Start Writing Facts. The Entire SDD Movement Is A
 
 มุมที่น่าสนใจสำหรับยุค agent: PBT เหมาะเป็นพิเศษกับโค้ดที่ AI เขียน เพราะมันตรวจ *พฤติกรรม* ไม่ผูกกับ *วิธีเขียน* — agent จะ implement แบบไหนก็ได้ ขอแค่ property ไม่พัง (หลักเดียวกับ [[behavioral-verifier]] ในโลก benchmark) และคนเขียน property ไม่กี่บรรทัดก็คุมงาน generate ได้กว้าง
 
+## PBT กับ UI: Bombadil
+
+PBT เริ่มขยับจาก function มาที่หน้า UI ด้วย **Bombadil** framework open-source ของ Antithesis ([GitHub](https://github.com/antithesishq/bombadil)) Bombadil สำรวจ web UI เองแบบ fuzzer และตรวจ property ที่เขียนเป็น temporal logic (LTL) เทียบกับ state ที่อ่านจาก DOM ระหว่างรัน spec เขียนเป็น TypeScript และขับ browser ผ่าน Playwright
+
+ทีม [[grok-bot|Grok Bot]] เพิ่งเริ่มใช้ Bombadil กับ UI [[lauren-tan|Lauren Tan]] เล่าใน [[all-code-is-slop-except-mine-lauren-tan|All Code Is Slop (Except Mine)]] ว่า Bombadil จับ UI bug ได้แล้วหลายตัว เธอวาง PBT ไว้เป็นชั้นหนึ่งของ verification คู่กับ [[runtime-verification]] และ [[formal-verification]] (talk ไม่ได้เล่าว่าต่อ Bombadil เข้ากับแอป Electron ยังไง)
+
+**ผลคือ:** property แบบ "ทุก state ของหน้าจอต้องเป็นแบบนี้" ทำให้ agent ทดสอบ UI ได้กว้างกว่าการเขียน e2e test ทีละ flow
+
 ## See also
+- [[formal-verification]]
+- [[runtime-verification]]
+- [[all-code-is-slop-except-mine-lauren-tan]]
 
 - [[facts-first]]
 - [[stop-writing-specs-start-writing-facts]]

@@ -1,6 +1,7 @@
 # Index
 
 ## Sources
+- [[all-code-is-slop-except-mine-lauren-tan]] — Lauren Tan / Grok Bot (AI Engineer, 2026-11-14): แก้ agent ทุกครั้งให้จบที่ lint rule หรือ API design, แบน comment 99%, review เหลือแค่ดู verification artifact; อ้างว่าทีมส่ง 11,000 PR ต่อเดือน revert ราว 0.5%
 - [[your-coding-agents-made-you-a-manager-osmani]] — Addy Osmani on briefing, self-verification, permissions, unattended work, and human responsibility; source-checked Thai summary.
 - [[components-of-agent-memory-anthropic]] — Anthropic on four memory layers, salience, dreaming, and task-dependent benefits of wikis plus source search; evaluation limits kept explicit.
 - [[introducing-gpt-6-cyber-openai]] — OpenAI เปิดตัวโมเดลหาช่องโหว่ที่ฝึกให้ทำตามขอบเขต พร้อมผลทดสอบ เงื่อนไขเข้าถึง และข้อจำกัดจาก system card
@@ -164,6 +165,9 @@
 - [[agent-client-protocol-docs]] — เอกสารทางการของ Agent Client Protocol (ACP): มาตรฐานเปิดให้ editor คุยกับ AI agent ผ่าน JSON-RPC 2.0 บน stdio (remote ผ่าน HTTP/WebSocket ยังทำอยู่) และใช้ JSON ของ MCP ซ้ำได้; ครอบ initialization, session และ prompt turn
 
 ## Entities
+- [[pstack]] — plugin skill/playbook ของ poteto สำหรับ Cursor และ Claude Code; มี `/statechart`, `/no-comments`, verify skill ที่มี feature map
+- [[grok-bot]] — แอป agent ของ SpaceXAI กับ Cursor (beta 2026-08-11) เป็นแอป Electron บน framework Dune; เคสหลักของ talk Lauren Tan
+- [[lauren-tan]] — engineer ทีม Grok Bot (ชื่อในเน็ต poteto) อยู่ในทีม React core; ผู้สร้าง pstack และเจ้าของแนวคิด organic architecture
 - [[gpt-6-cyber]] — รุ่นที่ฝึกต่อจาก GPT-6 Astra สำหรับงานตรวจความปลอดภัยที่ได้รับอนุญาต
 - [[dekwit]] — ช่อง YouTube ไทยสายวิทยาศาสตร์และเทคโนโลยี; อธิบายคณิตศาสตร์ด้วยภาพเปรียบใกล้ตัว; ที่มาของ ingest เรื่อง procedural generation
 - [[minecraft]] — เกม sandbox แบบบล็อก; ตัวอย่างหลักของโลกเป็นฟังก์ชัน: seed + LCG (m = 2^48), slime chunk, ถ้ำจาก noise ใน 1.18, โลกไม่มีขอบเลยต้องถามพิกัดได้ทันที
@@ -455,6 +459,10 @@
 - [[claude-context]] — เครื่องมือ open-source ที่บล็อก Milvus เสนอ เพิ่ม semantic search ให้ Claude Code ผ่าน MCP ด้วย AST-based chunking กับ Merkle tree sync; claim ว่าลด token ได้ 40%+
 
 ## Concepts
+- [[formal-verification]] — พิสูจน์ด้วยคณิตศาสตร์ (TLA+ model checking, Lean theorem proving); agent ทำให้ต้นทุนลดจนคุ้มกับ product code แต่พิสูจน์ model ไม่ใช่โค้ด
+- [[runtime-verification]] — ให้ agent รันโค้ดเองแล้วส่งหลักฐาน (video, screenshot) กลับมา; feature map เป็นคำเรียกร่วม, CLI ใน skill ใช้ซ้ำได้; ต่อยอดเป็น fuzz ทุก release
+- [[agent-trust-pyramid]] — พีระมิดกลับหัวของ Lauren Tan: ลงแรงที่ตัวโค้ดก่อน แล้ว lint/type/test แล้ว verification ส่วน prose (rules, skills, AGENTS.md) ใส่น้อยสุด
+- [[organic-architecture]] — codebase คือ input ก้อนใหญ่สุดของ agent จึงออกแบบให้โค้ดใหม่งอกไปทางที่ถูก: แบน API ที่ใช้ยาก, แยก directory ห้าม import ข้าม, กันของใหม่แล้วล้างของเก่า
 - [[managing-coding-agents]] — A practical guide to assigning coding-agent work, checking evidence, setting stop conditions, and reviewing only as much work as the team can own.
 - [[agent-memory-hierarchy]] — Transcripts, notes, linked representations, and injected context; separates access layers from memory types and storage choices.
 - [[procedural-generation]] — สร้างเนื้อหาจากกฎกับ seed แทนเก็บในไฟล์: โลกเป็นฟังก์ชัน; ชิ้นส่วน PRNG/noise/fractal/density/domain warping; เทียบทางฟังก์ชัน (Minecraft, No Man's Sky) กับลำดับเหตุการณ์ (Terraria) ว่าแต่ละทางยอมเสียอะไร
@@ -715,7 +723,7 @@
 - [[grpo]] — Group Relative Policy Optimization: วิธี RL แบบประหยัดของ DeepSeek ที่ไม่ต้องมี value model
 - [[harness-engineering]] — วิศวกรรม pipeline ของเหล่า agent สาย review/test/audit ที่ล้อมงานหลักเอาไว้
 - [[harness-guides-sensors]] — mental model ของ Böckeler: harness ฝั่งผู้ใช้คือระบบควบคุมที่มี guides (feedforward) + sensors (feedback), แบบ computational vs inferential, มี steering loop, หมวด regulation (maintainability/architecture/behaviour), แนวคิด harnessability และ harness template; Thoughtworks เพิ่มด่านคนเฉพาะจุดเป็นชั้นที่สาม
-- [[harness-ratchet]] — วินัยแปลง failure ของ agent ที่เห็นตรงหน้า ให้กลายเป็นข้อบังคับถาวรใน harness: rule, hook, test, lint, gate หรือ reviewer agent
+- [[harness-ratchet]] — วินัยแปลง failure ของ agent ที่เห็นตรงหน้า ให้กลายเป็นข้อบังคับถาวรใน harness: rule, hook, test, lint, gate หรือ API design; เคส Grok Bot ข้ามขั้น prose ไปเป็นโค้ดเลย จนแทบไม่เหลืออะไรให้ review
 - [[host-bridge]] — concept ของ thClaws: เชื่อม dashboard ของ agent เข้ากับ environment บนเครื่อง host จริง
 - [[hybrid-memory]] — สถาปัตยกรรมของ Mercury: Markdown ไว้ให้คนอ่าน substrate แบบ structured ไว้ให้ agent ใช้
 - [[instruction-budget]] — เพดานคำสั่งที่ model ทำตามพร้อมกันได้; นอกจากอย่าเติมจนเข้า dumb zone ยังต้อง audit กฎเก่าตาม model generation เพราะคำสั่งที่เคยช่วยอาจหมดอายุหรือขวาง capability ใหม่
