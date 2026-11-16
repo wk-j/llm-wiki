@@ -5,7 +5,7 @@ tags: [ai, agents, harness, orchestration, security, collaboration]
 url: https://www.databricks.com/blog/introducing-omnigent-meta-harness-combine-control-and-share-your-agents
 date_ingested: 2026-06-15
 created: 2026-06-15
-updated: 2026-06-15
+updated: 2026-11-16
 sources: []
 ---
 
@@ -64,7 +64,7 @@ Policy ที่อิง state คือจุดสำคัญ. Prompt บอ
 
 คนอื่นเปิด URL เข้ามาดูสิ่งที่ agent ทำ, comment บนไฟล์ และส่งคำสั่งต่อได้. แนวนี้ลดการ copy-paste ผลลัพธ์ออกไปคุยใน Docs หรือ Slack แล้วค่อยย้อนกลับมาสั่ง agent ใหม่.
 
-แต่ collaboration ไม่ได้ลบ [[orchestration-tax|ภาษีค่าควบคุมวง]]. มันลดต้นทุนการส่ง context และช่วยให้ review เกิดตรง session เดิม แต่ judgement และความรับผิดชอบสุดท้ายยังเป็นงานของคน.
+แต่ collaboration ไม่ได้ลบ [[orchestration-tax|orchestration tax]] (งานตรวจที่กองรอคนเมื่อเปิด agent หลายตัว). มันลดต้นทุนการส่ง context และช่วยให้ review เกิดตรง session เดิม แต่ judgement และความรับผิดชอบสุดท้ายยังเป็นงานของคน.
 
 **ได้อะไร:** handoff และ review เกิดบน state จริงของงาน แทนการเล่าซ้ำผ่านข้อความแยกส่วน.
 

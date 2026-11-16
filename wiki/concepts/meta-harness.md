@@ -3,7 +3,7 @@ title: Meta-Harness
 type: concept
 tags: [ai, agents, harness, orchestration, interoperability, security, collaboration]
 created: 2026-06-15
-updated: 2026-06-15
+updated: 2026-11-16
 sources: ["Introducing Omnigent A Meta-Harness to Combine, Control and Share Your Agents.md"]
 ---
 
@@ -48,7 +48,7 @@ Meta-harness เห็น action history ข้าม session และบัง
 
 Meta-harness ทำให้ live session และ working directory เป็นพื้นที่ร่วมงาน. คนอื่นเข้าดูไฟล์, comment และ steer agent จาก state เดียวกันได้ แทนการ copy-paste ผลลัพธ์ระหว่าง chat, Docs และ Slack.
 
-สิ่งนี้ลด context-switch และ handoff cost แต่ไม่กำจัด [[orchestration-tax|ภาษีค่าควบคุมวง]]. คนยังต้องใช้ judgement ตรวจและรับผิดชอบงานสุดท้าย.
+สิ่งนี้ลด context-switch และ handoff cost แต่ไม่ได้ทำให้ [[orchestration-tax|orchestration tax]] (งานตรวจที่กองรอคนเมื่อเปิด agent หลายตัว) หายไป. คนยังต้องใช้ judgement ตรวจและรับผิดชอบงานสุดท้าย.
 
 **ได้อะไร:** ทีมคุยกันบนงานจริงที่กำลังรัน ไม่ใช่คำบอกเล่าที่หลุดจาก context.
 

@@ -3,7 +3,7 @@ title: Cognitive Debt
 type: concept
 tags: [psychology, developer-experience, ai]
 created: 2026-05-05
-updated: 2026-07-03
+updated: 2026-11-16
 sources: [agentic-coding-trap.md, The Orchestration Tax.md, eternal-sloptember.md]
 ---
 
@@ -19,7 +19,7 @@ sources: [agentic-coding-trap.md, The Orchestration Tax.md, eternal-sloptember.m
 
 ## เชื่อมกับ Orchestration Tax
 
-[[addy-osmani|Addy Osmani]] ใน [[orchestration-tax|Orchestration Tax]] ชี้ว่า "ภาษีค่าควบคุมวง" ที่ไม่จ่ายคือวิธีสะสม technical debt กับ cognitive debt **พร้อมกัน** — เปิด agent เกินที่ review ไหว เราเลย merge ของที่อ่านไม่ละเอียด แล้ว mental model ต่อโค้ดเบสก็ค่อย ๆ เก่าและไม่ตรงจริง อาการกลางทางคือ [[cognitive-surrender]] (ยอมรับโค้ด agent เพราะไม่เหลือ attention จะคิดเอง) เขาอ้างงานเรื่อง cognitive debt ของ Margaret-Anne Storey (นักวิจัย software engineering) ที่ Ciera Jaspan ยกขึ้นมาบน panel ด้วย จุดเดียวกับที่ [[simon-willison|Simon Willison]] เตือน — หนี้ก้อนนี้ไม่โผล่บน dashboard จนกว่า production จะพัง
+[[addy-osmani|Addy Osmani]] ใน [[orchestration-tax|Orchestration Tax]] ชี้ว่า ถ้าเปิด agent แต่ไม่ยอมเสียเวลาตรวจงานให้ทัน หนี้จะพอกขึ้น **พร้อมกันสองก้อน** คือ technical debt กับ cognitive debt — เปิด agent เกินที่ review ไหว เราเลย merge ของที่อ่านไม่ละเอียด แล้ว mental model ต่อโค้ดเบสก็ค่อย ๆ เก่าและไม่ตรงจริง อาการกลางทางคือ [[cognitive-surrender]] (ยอมรับโค้ด agent เพราะไม่เหลือ attention จะคิดเอง) เขาอ้างงานเรื่อง cognitive debt ของ Margaret-Anne Storey (นักวิจัย software engineering) ที่ Ciera Jaspan ยกขึ้นมาบน panel ด้วย จุดเดียวกับที่ [[simon-willison|Simon Willison]] เตือน — หนี้ก้อนนี้ไม่โผล่บน dashboard จนกว่า production จะพัง
 
 ## วิธีแก้และป้องกัน
 1. **Human-in-the-loop**: อย่าปล่อยให้ Agent ทำงานคนเดียวโดยไม่ตรวจสอบ

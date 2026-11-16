@@ -3,15 +3,15 @@ title: "The Orchestration Tax"
 type: source
 tags: [ai, agents, productivity, attention, orchestration, concurrency, cognitive-debt]
 created: 2026-05-29
-updated: 2026-05-29
+updated: 2026-11-16
 sources: [The Orchestration Tax.md]
 ---
 
-# The Orchestration Tax / ภาษีค่าควบคุมวง
+# The Orchestration Tax / ต้นทุนแฝงตอนคุม agent หลายตัว
 
 โพสต์บน X ของ [[addy-osmani|Addy Osmani]] (วิศวกร Google เขียนเรื่อง web performance + agent architecture) เมื่อ 28 พฤษภาคม 2026 ว่าด้วยปัญหาหนึ่งที่มากับยุค "เปิด AI agent กี่ตัวก็ได้" — พอเปิด agent ง่ายมาก คนเลยลืมไปว่า **เปิด agent เพิ่มไม่ได้แปลว่ามี "เรา" เพิ่ม**
 
-แก่นของโพสต์: agentic workflow คือระบบ concurrent (ทำงานพร้อมกันหลายเส้น) อย่างหนึ่ง และในระบบนั้น **มนุษย์คือ component ที่ช้าที่สุดและทำงานทีละอย่าง (serial)** การ "ภาษีค่าควบคุมวง" (orchestration tax) คือราคาที่เราจ่ายเวลาลืมข้อนี้ ทางแก้จริงมีอย่างเดียว — **ออกแบบความสนใจ (attention) ของตัวเองให้เหมือนที่เราออกแบบระบบ concurrent**
+แก่นของโพสต์: agentic workflow คือระบบ concurrent (ทำงานพร้อมกันหลายเส้น) อย่างหนึ่ง และในระบบนั้น **มนุษย์คือ component ที่ช้าที่สุดและทำงานทีละอย่าง (serial)** ส่วน orchestration tax ก็คือราคาที่เราต้องจ่ายเวลาลืมข้อนี้ ทางแก้จริงมีอย่างเดียว — **ออกแบบความสนใจ (attention) ของตัวเองให้เหมือนที่เราออกแบบระบบ concurrent**
 
 แนวคิดหลักของโพสต์แยกออกมาเป็นหน้า concept: [[orchestration-tax]]
 

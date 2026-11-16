@@ -3,11 +3,11 @@ title: Orchestration Tax
 type: concept
 tags: [ai, agents, productivity, attention, orchestration, concurrency, bottleneck]
 created: 2026-05-29
-updated: 2026-11-15
+updated: 2026-11-16
 sources: [The Orchestration Tax.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, Agentic Code Review.md, "รู้จักกับ Loop Engineering — mikelopster transcript", techsauce-ai-brain-fry.md, l8-principals-agentic-engineering-workflow-kun-chen.md, aom-fable-elysia-2-audit.md, how-ai-became-more-expensive-than-workers-it-replaced.md, stop-building-ai-agents-old-way.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, piyalitt-codex-keynote-attention-not-token.md, bun-in-rust.md, the-new-software-lifecycle.md, dhh-ai-programming-setup-lex-clips.md, boris-cherny-cut-80-percent-claude-code-prompt.md, your-coding-agents-made-you-a-manager-osmani.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
-# Orchestration Tax / ภาษีค่าควบคุมวง
+# Orchestration Tax / ต้นทุนแฝงตอนคุม agent หลายตัว
 
 **Orchestration Tax** คือต้นทุนที่เกิดตอนคนเปิด AI agent หลายตัวพร้อมกันแล้วลืมไปว่า การเปิด agent เพิ่มไม่ได้ทำให้มี "เรา" เพิ่ม นิยามของ [[addy-osmani|Addy Osmani]] (วิศวกร Google) คือ **ช่องว่างเชิงโครงสร้างระหว่างของที่ agent ผลิตได้ กับของที่เรา merge เข้าระบบได้จริง** — สิ่งที่เกิดขึ้นเมื่อเอา resource ที่ทำงานทีละเส้น (serial) ไปคุม resource ที่ทำงานขนาน (concurrent)
 
