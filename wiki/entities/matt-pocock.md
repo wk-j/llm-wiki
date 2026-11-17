@@ -3,8 +3,8 @@ title: Matt Pocock
 type: entity
 tags: [developer, typescript, ai, automation]
 created: 2026-04-25
-updated: 2026-07-12
-sources: [matt-pocock-software-fundamentals.md, "New Skills! handoff, prototype, review and writing-*  Skills Changelog.md", "Matt Pocock’s Agentic Engineering Workflow (just copy him).md", matt-pocock-dumb-zone-compaction.md, wayfinder-skill.md, new-skills-v1-1-wayfinder-research-implement-to-spec-to-tickets.md]
+updated: 2026-11-17
+sources: [matt-pocock-technology-assessment-prompt.md, matt-pocock-software-fundamentals.md, "New Skills! handoff, prototype, review and writing-*  Skills Changelog.md", "Matt Pocock’s Agentic Engineering Workflow (just copy him).md", matt-pocock-dumb-zone-compaction.md, wayfinder-skill.md, new-skills-v1-1-wayfinder-research-implement-to-spec-to-tickets.md]
 ---
 
 # Matt Pocock
@@ -62,6 +62,10 @@ Pocock เชื่อว่า **"Software Fundamentals Matter More Than Ever"*
 ใน [[new-skills-v1-1-wayfinder-research-implement-to-spec-to-tickets|Skills v1.1 changelog]], Pocock ประกอบ skill ที่มีให้เป็น flow เต็ม: `grill/wayfind → spec → tickets → implement → review → commit`. `/to-PRD` เปลี่ยนเป็น `/to-spec`; `/to-issues` เปลี่ยนเป็น `/to-tickets`; และ `/review` ที่เคยอยู่ระหว่างทำถูกนำมาใช้จริงพร้อม refactoring smells.
 
 การเปลี่ยนที่สำคัญกว่าชื่อคือ boundary ของ judgement. Agent หา facts จาก repo ได้เอง แต่ decisions ต้องถามคน. Grilling จึงมี confirmation gate ห้ามรีบ implement ก่อน shared understanding ได้รับการยืนยัน. ส่วน implementation ใช้ TDD/test/type check แล้วส่งต่อให้ review สองแกน.
+
+## ประเมินเทคโนโลยีก่อนรับมาใช้
+
+ใน [[matt-pocock-technology-assessment-prompt|Prompt of the day ที่ผู้ใช้แนบเป็นภาพ]] Matt ให้ agent ศึกษาเทคโนโลยี หาปัญหายากในแอปที่มันอาจช่วยได้ สร้าง PoC ใน draft PR แล้วตรวจผลก่อนแนะนำ เขาให้ดูทั้ง API, type safety, test, complexity, docs และ deployment ดูกรอบ [[evidence-based-technology-assessment]]; ภาพไม่มีวันเผยแพร่หรือผลประเมิน XState จริง
 
 ## ดูเพิ่ม
 - [[matt-pocock-software-fundamentals]]

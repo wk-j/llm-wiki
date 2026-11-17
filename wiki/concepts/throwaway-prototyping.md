@@ -3,8 +3,8 @@ title: Throwaway Prototyping
 type: concept
 tags: [ai, prototyping, workflow, ui, software-engineering]
 created: 2026-05-12
-updated: 2026-07-21
-sources: ["New Skills! handoff, prototype, review and writing-*  Skills Changelog.md", a-field-guide-to-fable-finding-your-unknowns.md, new-skills-v1-1-wayfinder-research-implement-to-spec-to-tickets.md, teepagorn-ten-lessons-building-with-ai.md]
+updated: 2026-11-17
+sources: [matt-pocock-technology-assessment-prompt.md, "New Skills! handoff, prototype, review and writing-*  Skills Changelog.md", a-field-guide-to-fable-finding-your-unknowns.md, new-skills-v1-1-wayfinder-research-implement-to-spec-to-tickets.md, teepagorn-ten-lessons-building-with-ai.md]
 ---
 
 # Throwaway Prototyping / Prototype แบบทิ้งได้
@@ -70,6 +70,10 @@ Prototype ที่ดีควรถูกส่งต่อให้ implement
 คำว่า throwaway ต้องจริง. ถ้า prototype ถูกยกเข้า production แบบไม่ตรวจ จะกลายเป็น [[vibecoded-slop|vibecoded slop]] อีกแบบหนึ่ง
 
 Prototype มีไว้หาคำตอบ ไม่ใช่เลี่ยง design. พอได้คำตอบแล้ว ต้องกลั่นกลับเป็น spec, issue, หรือ implementation plan ที่ชัดก่อนให้ agent สร้างของจริง
+
+## PoC เพื่อประเมินเทคโนโลยี
+
+[[matt-pocock-technology-assessment-prompt|Prompt ประเมินเทคโนโลยีของ Matt]] ให้สร้าง PoC ใน draft PR กับปัญหายากในแอป แล้วตรวจผลก่อนตัดสินใจ ต่างจาก prototype ที่กำหนดให้ทิ้ง เพราะโพสต์ไม่ได้ระบุว่าต้องทิ้งหรือ merge ผลคือใช้ artifact ตอบว่าเทคโนโลยีช่วยจริงไหม พร้อมดู API, types, test, complexity, docs และ deployment ตาม [[evidence-based-technology-assessment]]
 
 ## See also
 

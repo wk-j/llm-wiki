@@ -3,8 +3,8 @@ title: Agent Experience (AX)
 type: concept
 tags: [ai, agents, codebase, dx, harness, software-engineering]
 created: 2026-06-21
-updated: 2026-11-15
-sources: ["Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, dhh-ai-programming-setup-lex-clips.md, all-code-is-slop-except-mine-lauren-tan.md]
+updated: 2026-11-17
+sources: [matt-pocock-technology-assessment-prompt.md, "Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, dhh-ai-programming-setup-lex-clips.md, all-code-is-slop-except-mine-lauren-tan.md]
 ---
 
 # Agent Experience (AX) / ประสบการณ์ของ agent ในโค้ดเบส
@@ -71,6 +71,10 @@ AX ไม่ได้จบที่ตอน agent เขียนโค้ด 
 DHH เล่าว่าพบข้อจำกัดกับ Raycast และ key binding บน Mac ส่วน Lex Fridman แย้งว่ามีวิธีอ้อม จึงเก็บทั้งสองความเห็นไว้ ยังไม่ใช้คลิปนี้ตัดสินว่า Linux เหนือกว่าทุกงานหรือ macOS ทำ automation เหล่านี้ไม่ได้ ข้อสังเคราะห์ที่นำมาใช้กับ AX คือควรดูว่า agent เข้าถึงและปรับการตั้งค่าที่งานต้องใช้ได้แค่ไหน
 
 ผลคือ นอกจาก codebase กับ tool output แล้ว config และวิธีตั้งค่าเครื่องก็มีผลต่อความสะดวกของ agent และความสามารถในการทำ workflow เดิมซ้ำ
+
+## AX ของ API ที่กำลังเลือกใช้
+
+ใน [[matt-pocock-technology-assessment-prompt|prompt ประเมินเทคโนโลยี]] Matt เสนอให้ดูว่า API มีรายละเอียดและทางเลือกให้ตัดสินใจมากแค่ไหน เขามองว่าทางเลือกน้อยช่วยให้ agent ทำงานได้ดีกว่า จึงควรประเมินควบคู่กับ type safety, test และ docs ไม่ใช่ดูแค่ feature ข้อนี้เป็นความเห็นในโพสต์ ไม่ใช่ผล benchmark ดู [[evidence-based-technology-assessment]] สำหรับกรอบทดลองกับแอปจริง
 
 ## ดูเพิ่ม
 

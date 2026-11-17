@@ -1556,3 +1556,6 @@ Updated: [[addy-osmani]], [[your-coding-agents-made-you-a-manager-osmani]], [[ma
 อัปเดต: [[harness-ratchet]], [[harness-guides-sensors]], [[agentic-code-review]], [[orchestration-tax]], [[agent-experience]], [[software-entropy]], [[property-based-testing]], [[vibecoded-slop]], [[verifiability]], [[cursor]], [[electron]]
 
 **Caveats:** ตัวเลข 3,000/11,000 PR, revert 0.5% และ performance เป็นคำบอกเล่าบนเวที; ชื่อคลิปเขียน "SpaceXSI" แต่ข่าวใช้ SpaceXAI; ค้นไม่เจอ tweet ของ Cindy (70% token ไปที่ verification); บันทึกข้อขัดแย้งกับ Mario Zechner เรื่องต้องอ่านทุกบรรทัดในงาน critical
+
+## [2026-11-17] ingest | Matt Pocock Technology Assessment Prompt
+Ingested the user-provided X screenshot into a Thai source summary and an evidence-based technology assessment concept. Updated Matt Pocock, Agent Experience, and Throwaway Prototyping with reciprocal context. Publication date and permalink are unknown; the screenshot supplies a prompt, not verified XState release information or PoC results.

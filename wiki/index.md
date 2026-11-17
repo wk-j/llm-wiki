@@ -1,6 +1,7 @@
 # Index
 
 ## Sources
+- [[matt-pocock-technology-assessment-prompt]] — Matt Pocock’s screenshot prompt: research, app-specific PoC in a draft PR, verification, and six technology assessment criteria; no XState results provided.
 - [[all-code-is-slop-except-mine-lauren-tan]] — Lauren Tan / Grok Bot (AI Engineer, 2026-11-14): แก้ agent ทุกครั้งให้จบที่ lint rule หรือ API design, แบน comment 99%, review เหลือแค่ดู verification artifact; อ้างว่าทีมส่ง 11,000 PR ต่อเดือน revert ราว 0.5%
 - [[your-coding-agents-made-you-a-manager-osmani]] — Addy Osmani on briefing, self-verification, permissions, unattended work, and human responsibility; source-checked Thai summary.
 - [[components-of-agent-memory-anthropic]] — Anthropic on four memory layers, salience, dreaming, and task-dependent benefits of wikis plus source search; evaluation limits kept explicit.
@@ -459,6 +460,7 @@
 - [[claude-context]] — เครื่องมือ open-source ที่บล็อก Milvus เสนอ เพิ่ม semantic search ให้ Claude Code ผ่าน MCP ด้วย AST-based chunking กับ Merkle tree sync; claim ว่าลด token ได้ 40%+
 
 ## Concepts
+- [[evidence-based-technology-assessment]] — Evaluate technology against a real application problem with a verified PoC, API and type safety checks, testing, complexity, docs, and deployment tradeoffs.
 - [[formal-verification]] — พิสูจน์ด้วยคณิตศาสตร์ (TLA+ model checking, Lean theorem proving); agent ทำให้ต้นทุนลดจนคุ้มกับ product code แต่พิสูจน์ model ไม่ใช่โค้ด
 - [[runtime-verification]] — ให้ agent รันโค้ดเองแล้วส่งหลักฐาน (video, screenshot) กลับมา; feature map เป็นคำเรียกร่วม, CLI ใน skill ใช้ซ้ำได้; ต่อยอดเป็น fuzz ทุก release
 - [[agent-trust-pyramid]] — พีระมิดกลับหัวของ Lauren Tan: ลงแรงที่ตัวโค้ดก่อน แล้ว lint/type/test แล้ว verification ส่วน prose (rules, skills, AGENTS.md) ใส่น้อยสุด
