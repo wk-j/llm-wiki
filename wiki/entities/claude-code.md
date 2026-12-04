@@ -3,8 +3,8 @@ title: Claude Code
 type: entity
 tags: [ai, claude, tools, agents, cli, coding]
 created: 2026-04-16
-updated: 2026-09-14
-sources: [Introducing Claude Opus 4.7.md, Using Claude Code Session Management & 1M Context.md, forrestchang andrej-karpathy-skills.md, alex-ker-harnesses-optimize.md, Create custom subagents - Claude Code Docs.md, opencode-vs-claude-code-morph.md, Remote Control - Claude Code Docs.md, cyril-xbt-claude-md-guide.md, This Anthropic Engineer Uses Claude Code Differently Than Everyone Else.md, why-im-against-claude-codes-grep-only-retrieval.md, Agent Harness Engineering.md, thariq-html-effectiveness.md, improved-15-llms-harness-changed.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, "รู้จักกับ Loop Engineering — mikelopster transcript", zoran-horvat-claude-no-planning-engine.md, planning-mode-dangerous-illusion.md, how-ai-became-more-expensive-than-workers-it-replaced.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, bun-in-rust.md, claude-codes-new-intent-md-rob-shocks.md, boris-cherny-cut-80-percent-claude-code-prompt.md, ai-native-sdlc-playbook.md]
+updated: 2026-12-04
+sources: [Introducing Claude Opus 4.7.md, Using Claude Code Session Management & 1M Context.md, forrestchang andrej-karpathy-skills.md, alex-ker-harnesses-optimize.md, Create custom subagents - Claude Code Docs.md, opencode-vs-claude-code-morph.md, Remote Control - Claude Code Docs.md, cyril-xbt-claude-md-guide.md, This Anthropic Engineer Uses Claude Code Differently Than Everyone Else.md, why-im-against-claude-codes-grep-only-retrieval.md, Agent Harness Engineering.md, thariq-html-effectiveness.md, improved-15-llms-harness-changed.md, How to Keep Shipping When You Walk Away from Your Desk — Zack Proser, WorkOS.md, "รู้จักกับ Loop Engineering — mikelopster transcript", zoran-horvat-claude-no-planning-engine.md, planning-mode-dangerous-illusion.md, how-ai-became-more-expensive-than-workers-it-replaced.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, bun-in-rust.md, claude-codes-new-intent-md-rob-shocks.md, boris-cherny-cut-80-percent-claude-code-prompt.md, ai-native-sdlc-playbook.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # Claude Code
@@ -101,6 +101,10 @@ Boris แนะนำให้ผู้ใช้ลองทบทวน `CLAUDE
 **ผลคือ:** Claude Code ไม่ใช่ harness คงที่ที่เปลี่ยนแค่ model ข้างใน ทั้งสองชั้นต้องถูก eval เป็นคู่ทุกครั้งที่ capability ขยับ
 
 ดู [[claude-code-remote-surfaces]] สำหรับการจัดกรอบสองแกน (local vs cloud × human vs event)
+
+## ถูกวัดในเปเปอร์ Freehand (2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] จับ Claude Code ในโหมดที่ไม่โต้ตอบแล้วพบ tool ที่เปิดอยู่ 22 ตัว และ prefix เริ่มต้นประมาณ 8.5K token พร้อม reminder ระหว่างรัน. บน Claude Opus 5.5 ผู้เขียนรายงานว่า [[freehand|Freehand]] ได้คะแนนสูงกว่าและถูกกว่า Claude Code ในห้า benchmark. บน Claude Sonnet 5.5 ซึ่งเป็นรุ่นชั้นรอง Claude Code นำคะแนนกลับบน Terminal-Bench 4. เขายังนับ reminder ที่ถูกฉีดระหว่างรันได้ 38–199 ครั้งต่องานตามชุดทดสอบ. ตัวเลขเป็นผลที่ผู้เขียนวัดเอง และไม่ได้ลบเรื่องที่ Boris ตัด prompt ของ Opus 5 ไปก่อนหน้านี้. สองแหล่งคนละรุ่น คนละชุดวัด.
 
 ## Effort levels
 

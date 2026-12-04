@@ -3,8 +3,8 @@ title: Codex (OpenAI)
 type: entity
 tags: [ai, tools, cli, coding, harness]
 created: 2026-04-18
-updated: 2026-07-12
-sources: [alex-ker-harnesses-optimize.md, Piyalitt Ittichaiwong - GPT-5.5 Launch.md, "รู้จักกับ Loop Engineering — mikelopster transcript", piyalitt-codex-keynote-attention-not-token.md, gpt-5-6-and-openai-build-week-aimeowyak.md]
+updated: 2026-12-04
+sources: [alex-ker-harnesses-optimize.md, "Piyalitt Ittichaiwong - GPT-5.5 Launch.md", "รู้จักกับ Loop Engineering — mikelopster transcript", piyalitt-codex-keynote-attention-not-token.md, gpt-5-6-and-openai-build-week-aimeowyak.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # Codex (OpenAI)
@@ -64,6 +64,10 @@ Coding harness จาก [[openai|OpenAI]] — เป็นหนึ่งใน
 
 จุดเสี่ยงตามมาคือ model ที่มี agency สูงอาจทำเกินสั่งหรือก่อค่าใช้จ่ายโดยไม่ถาม จึงต้องมี permission, budget และ approval gate โดยเฉพาะ action ที่ส่งข้อมูล ซื้อ ลบ หรือใช้ API แพง
 
+## ถูกวัดในเปเปอร์ Freehand (2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] audit Codex ว่ามี prefix คงที่ประมาณ 15.1K token, จุดเรียกประมาณ 23 จุด, และสรุป context อัตโนมัติที่ 90% ของ window. บน GPT-6-astra ผู้เขียนรายงานว่า [[freehand|Freehand]] ได้คะแนนสูงกว่าและถูกกว่า Codex ในห้า benchmark ที่เขาวัด. บน GPT-6 Sol ซึ่งเป็นรุ่นชั้นรอง Codex นำคะแนนกลับ. การสลับเฉพาะ prompt กับชุด tool ของ Codex เข้าไปใน loop ของ Freehand ทำให้คะแนนตกและแพงขึ้นในการทดลองของเขา. ตัวเลขเป็นผลที่ผู้เขียนวัดเอง.
+
 ## ดูเพิ่ม
 
 - [[claude-code]]
@@ -82,3 +86,5 @@ Coding harness จาก [[openai|OpenAI]] — เป็นหนึ่งใน
 - [[computer-use]]
 - [[gpt-5-6-and-openai-build-week-aimeowyak]]
 - [[ai-engineer-worlds-fair]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

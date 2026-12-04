@@ -3,8 +3,8 @@ title: Coding Harness
 type: concept
 tags: [ai, tools, agents, software-engineering, harness]
 created: 2026-04-18
-updated: 2026-10-07
-sources: [alex-ker-harnesses-optimize.md, building-pi-world-of-slop.md, Agent Harness Engineering.md, software-writing-software-gone-right.md, improved-15-llms-harness-changed.md, "Introducing Omnigent A Meta-Harness to Combine, Control and Share Your Agents.md", "Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, aom-fable-elysia-2-audit.md, zoran-horvat-claude-no-planning-engine.md, planning-mode-dangerous-illusion.md, stop-building-ai-agents-old-way.md, the-new-software-lifecycle.md, boris-cherny-cut-80-percent-claude-code-prompt.md, opencode-reloaded.md, engineering-the-harness-thoughtworks.md, what-is-codemode-armin-ronacher.md]
+updated: 2026-12-04
+sources: [alex-ker-harnesses-optimize.md, building-pi-world-of-slop.md, Agent Harness Engineering.md, software-writing-software-gone-right.md, improved-15-llms-harness-changed.md, "Introducing Omnigent A Meta-Harness to Combine, Control and Share Your Agents.md", "Matt Pocock’s Agentic Engineering Workflow (just copy him).md", "i don't want to use your agent — @RhysSullivan.md", l8-principals-agentic-engineering-workflow-kun-chen.md, aom-fable-elysia-2-audit.md, zoran-horvat-claude-no-planning-engine.md, planning-mode-dangerous-illusion.md, stop-building-ai-agents-old-way.md, the-new-software-lifecycle.md, boris-cherny-cut-80-percent-claude-code-prompt.md, opencode-reloaded.md, engineering-the-harness-thoughtworks.md, what-is-codemode-armin-ronacher.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # Coding Harness / ตัวครอบของ Coding Agent
@@ -119,6 +119,18 @@ harness ไม่หาย แต่เนื้อในเปลี่ยน. 
 นี่ทำให้ [[harness-ratchet|harness ratchet]] ต้องเดินได้สองทิศ: เพิ่ม control เมื่อ failure เกิดซ้ำ และถอด control เมื่อ model รุ่นใหม่ไม่ต้องใช้หรือเมื่อ control นั้นขวาง [[model-elicitation|ความสามารถของ model]] สิ่งที่ยังต้องคงไว้คือ contract ของ product กับ safety boundary ที่บังคับจากภายนอก เช่น permission, sandbox, static analysis และ audit
 
 **ได้อะไร:** harness ที่เรียนรู้ไม่ใช่ harness ที่โตไม่หยุด แต่เป็น harness ที่แต่ละชิ้นยังพิสูจน์หน้าที่ของตัวเองได้
+
+## วัดว่า preset ช่วยหรือขวาง (Freehand, 2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] วัดคำถามที่หัวข้อ Cursor กับ Boris ปูไว้: ของที่ harness ตัดสินแทน model ไว้ก่อนเห็นงาน ยังคุ้มอยู่ไหมเมื่อ model เก่งขึ้น.
+
+[[freehand|Freehand]] คืนสามเรื่องให้ model. กลยุทธ์ไม่มี workflow ใน prompt. การลงมือเหลือ `bash` ตัวเดียวและให้ model ตั้ง timeout เอง. ความจำเป็นไฟล์ transcript ที่แก้ได้ ไม่ใช่ [[compaction]] ตามเปอร์เซ็นต์ของ window. ทุกเทิร์นมี footer บอก context, token, ค่าใช้จ่าย, และเวลา แต่ไม่สั่งว่าต้องทำอะไร. Permission, sandbox, และงบรวมยังอยู่ที่เครื่องรัน.
+
+ผู้เขียนรายงานว่าบน model แนวหน้าสามตระกูล Freehand ได้คะแนนสูงกว่า harness ของค่ายเจ้าของ model ในทุกช่องที่วัด เฉลี่ย +5.1 จุด และค่าใช้จ่ายเฉลี่ยต่องานต่ำลง 49%. บน model ชั้นรองของครอบครัวเดียวกัน ลำดับคะแนนกลับด้าน. Ablation ใน loop เดียวกันชี้ว่าคะแนนมาจากการถอด prompt กับ tool ที่สั่งไว้ ส่วนการให้ model จัด memory เองช่วยลดเงินบนงานยาวมากกว่าช่วยเพิ่มคะแนน. ตัวเลขทั้งหมดเป็นผลที่ผู้เขียนวัดเอง และความเร็วเป็นค่าเฉลี่ย ไม่ใช่ชนะทุกช่อง. รายละเอียดอยู่ที่หน้าแหล่ง.
+
+หน้านี้เดิมบอกว่า harness คือสิ่งที่เราคุมได้ และควรสะสมกฎจากความพลาด ([[harness-ratchet]]). เปเปอร์ไม่ได้ลบข้อนั้นสำหรับ model ที่ยังพลาดซ้ำ ๆ. มันเพิ่มเงื่อนไขว่ากฎซึ่งตรึงวิธีแก้งานไว้ก่อนเห็นงาน เริ่มแพ้เมื่อ model ใช้หลักฐานระหว่างรันได้ดีกว่า. Test, permission, และ sandbox ไม่ได้อยู่ในก้อนที่เขาบอกให้ถอด.
+
+**ได้อะไร:** ถามแยกเป็นชิ้นว่า control นี้กันความพลาดของ model รุ่นนี้ หรือไปทับการตัดสินใจที่ model ทำได้เองแล้ว.
 
 ## Harness เป็นซอฟต์แวร์ที่ต้อง review (Thoughtworks, 2026-09)
 
@@ -307,3 +319,5 @@ Heuristic ง่ายๆ คือ — **ถ้าต้องการแค�
 - [[codemode]]
 - [[harness-vs-execution-environment]]
 - [[what-is-codemode-armin-ronacher]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

@@ -4,12 +4,12 @@ title: Hotcache
 
 # Hotcache
 
-Last updated: 2026-11-17 (ingest Matt Pocock technology assessment prompt)
+Last updated: 2026-12-04 (ingest Freehand bitter-lesson paper)
 
 Read this first each session. **Keep it under ~120 lines**: Recent activity holds the last 5 entries at 2–3 lines each, and the oldest drops off when a new one goes in. Full history lives in `wiki/log.md` and git.
 
 <!-- stats:start -->
-- **Pages:** 163 sources · 318 concepts · 292 entities · 0 analysis
+- **Pages:** 164 sources · 318 concepts · 293 entities · 0 analysis
 <!-- stats:end -->
 
 ## Working fast
@@ -50,8 +50,8 @@ Mostly AI-assisted software engineering, plus a few side clusters.
 
 ## Recent activity (last 5)
 
+- **2026-12-04 ingest** `[[freehand-bitter-lesson-agent-harnesses]]` + `[[freehand]]` — Microsoft Research: ให้ model ได้ shell, memory ที่แก้เอง, และ meter. บน model แนวหน้าผู้เขียนรายงานว่าสูงกว่า harness ค่ายเจ้าของเฉลี่ย +5.1 จุด และถูกกว่า 49% แต่ model ชั้นรองลำดับกลับด้าน. ตัวเลขเป็นผลของผู้เขียน ไม่ได้รันซ้ำ.
 - **2026-11-17 ingest** `[[matt-pocock-technology-assessment-prompt]]` + `[[evidence-based-technology-assessment]]` — Screenshot prompt: real-app PoC, verification, six assessment criteria. Updated Matt, AX, and prototyping; no permalink, publication date, or actual XState evaluation supplied.
 - **2026-11-15 ingest** `[[all-code-is-slop-except-mine-lauren-tan]]` — Lauren Tan (Grok Bot, AI Engineer talk; user sent only the URL, transcript pulled with `yt-dlp`): turn every agent correction into a lint rule or API change, ban comments, review verification artifacts. New `[[organic-architecture]]`, `[[agent-trust-pyramid]]`, `[[runtime-verification]]`, `[[formal-verification]]`, `[[grok-bot]]`, `[[pstack]]`, `[[lauren-tan]]`. Open conflict: Lauren says most product code needs no deep review; Mario Zechner says read every line of critical code.
 - **2026-11-09 edit** `[[addy-osmani]]` and the coding-agent management pages clarified again: explicit actors, tools, tests, review steps, and decisions instead of vague system descriptions. Rechecked the source and preserved separate agent-memory corrections.
 - **2026-11-09 edit** `[[your-coding-agents-made-you-a-manager-osmani]]` and `[[managing-coding-agents]]` rewritten from the verified full X article in concrete Thai. Clarified eight related additions, corrected earlier-blog provenance, and preserved existing agent-memory edits.
-- **2026-11-09 ingest** `[[your-coding-agents-made-you-a-manager-osmani]]` + `[[managing-coding-agents]]` — Addy: ใช้ coding agent ทั้งวันคือการจัดการแล้ว ให้มันตรวจเอง และอย่ามอบหมายการตัดสินใจ. Updated related Addy pages; X article text retrieved via FxTwitter API (direct X returned 403).

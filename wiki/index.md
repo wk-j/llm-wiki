@@ -1,6 +1,7 @@
 # Index
 
 ## Sources
+- [[freehand-bitter-lesson-agent-harnesses]] — เปเปอร์ Microsoft Research (ธ.ค. 2026): harness ที่ให้ shell, memory ที่แก้เอง, และ meter ได้คะแนนสูงกว่า harness ค่ายเจ้าของบน model แนวหน้า แต่ model ชั้นรองลำดับกลับด้าน
 - [[matt-pocock-technology-assessment-prompt]] — Matt Pocock’s screenshot prompt: research, app-specific PoC in a draft PR, verification, and six technology assessment criteria; no XState results provided.
 - [[all-code-is-slop-except-mine-lauren-tan]] — Lauren Tan / Grok Bot (AI Engineer, 2026-11-14): แก้ agent ทุกครั้งให้จบที่ lint rule หรือ API design, แบน comment 99%, review เหลือแค่ดู verification artifact; อ้างว่าทีมส่ง 11,000 PR ต่อเดือน revert ราว 0.5%
 - [[your-coding-agents-made-you-a-manager-osmani]] — Addy Osmani on briefing, self-verification, permissions, unattended work, and human responsibility; source-checked Thai summary.
@@ -166,6 +167,7 @@
 - [[agent-client-protocol-docs]] — เอกสารทางการของ Agent Client Protocol (ACP): มาตรฐานเปิดให้ editor คุยกับ AI agent ผ่าน JSON-RPC 2.0 บน stdio (remote ผ่าน HTTP/WebSocket ยังทำอยู่) และใช้ JSON ของ MCP ซ้ำได้; ครอบ initialization, session และ prompt turn
 
 ## Entities
+- [[freehand]] — harness ของ Microsoft Research ที่ให้ model ใช้ bash ตัวเดียว แก้ transcript เอง และเห็นต้นทุนทุกเทิร์น
 - [[pstack]] — plugin skill/playbook ของ poteto สำหรับ Cursor และ Claude Code; มี `/statechart`, `/no-comments`, verify skill ที่มี feature map
 - [[grok-bot]] — แอป agent ของ SpaceXAI กับ Cursor (beta 2026-08-11) เป็นแอป Electron บน framework Dune; เคสหลักของ talk Lauren Tan
 - [[lauren-tan]] — engineer ทีม Grok Bot (ชื่อในเน็ต poteto) อยู่ในทีม React core; ผู้สร้าง pstack และเจ้าของแนวคิด organic architecture
@@ -319,7 +321,7 @@
 - [[frontierswe]] — benchmark งาน coding แบบ ultra-long-horizon ของ Proximal (20 ชั่วโมงต่อโจทย์); ยังไม่ saturate; เห็นภาพเดียวกับ DeepSWE (ท็อป 2 ทิ้งห่างที่เหลือเยอะ)
 - [[datacurve]] — ทีมเบื้องหลัง benchmark DeepSWE
 - [[proximal]] — ทีมเบื้องหลัง benchmark FrontierSWE
-- [[mini-swe-agent]] — harness แบบ minimal ที่มี bash tool ตัวเดียว; DeepSWE ใช้เพื่อแยกความสามารถของ model ออกจาก scaffolding
+- [[mini-swe-agent]] — harness ที่ให้ bash ตัวเดียว; DeepSWE ใช้แยก model จาก scaffolding ส่วนเปเปอร์ Freehand ชี้ว่า timeout กับ checklist ที่ล็อกไว้ยังไม่เท่ากับการคืนการควบคุม
 - [[can-boluk]] — engineer; maintainer ของ oh-my-pi; ผู้เขียน Hashline edit format และ react-edit-benchmark
 - [[oh-my-pi]] — fork ของ pi โดย Can Bölük; เป็น lab ทดลอง harness แบบไม่ผูกกับ model ไหน; มี Hashline กับ structured subagent outputs
 - [[thorsten-ball]] — engineer ที่ Sourcegraph/Amp; ผู้เขียน manifesto Software After Software และหนังสือ "Writing an Interpreter in Go"
@@ -351,7 +353,7 @@
 - [[chase-ai]] — content creator เจ้าของ AI agency; สาย Claude Code ตัวจริง; เขียน Claude Code Masterclass
 - [[impeccable]] — skill กับชุดเครื่องมือ design แบบ open-source สำหรับ Claude Code; เน้น UI รสนิยมดีและแก้หน้าเว็บสดๆ ใน browser
 - [[iii-triple-i]] — backend engine แบบ open-source สำหรับ AI agents สร้างบน WTF Primitives
-- [[microsoft]] — ยักษ์ใหญ่เทคโนโลยี; กำลังหันมาพึ่งตัวเองด้าน AI ทำ model เอง และปรับดีลกับ OpenAI เป็นแบบไม่ exclusive
+- [[microsoft]] — บริษัทเทคโนโลยีที่ทำ model เอง ปรับดีล OpenAI และขาย Claude บน Foundry; Microsoft Research เปิด harness Freehand ในปี 2026
 - [[milvus]] — vector database แบบ open-source สำหรับงาน AI สเกลใหญ่และ code retrieval
 - [[zilliz]] — บริการ cloud แบบ managed ของ Milvus
 - [[abn-amro]] — ธนาคารเนเธอร์แลนด์ สาย private banking มายาวนาน
@@ -580,7 +582,7 @@
 - [[strategic-vs-tactical-programming]] — การแบ่งของ Ousterhout; AI กินงาน tactical (เขียนโค้ด) ไปแล้ว คนเลยต้องเล่นฝั่ง strategic (ออกแบบ, interface, ตี scope); สกิลของเราคือเพดานของสิ่งที่ AI ทำได้; senior ได้ 10x ส่วน junior ได้นิดเดียว
 - [[skill-procedures-vs-abilities]] — skill ของ agent มีสองแบบตามว่าใครเป็นคนเรียกใช้: procedures (เราขับเอง: grill me, 2prd) กับ abilities (model ขับเอง: coding standards); Pocock ชอบ procedures เพราะเก็บความรู้ไว้ที่คน และกัน description รั่วเข้า context (ปิด model invocation)
 - [[knowledge-skills-wisdom]] — กรอบสอนงานของ Pocock: knowledge (รู้อะไร) + skills (muscle memory) ห่อเป็น skill ใช้ซ้ำได้; ส่วน wisdom (เมื่อไหร่/ที่ไหน) ห่อไม่ได้ ต้องลงมือทำในบริบทจริงเท่านั้น
-- [[bitter-lesson]] — บทเรียน ML ของ Sutton (ระยะยาว compute ดิบชนะการจูนมือ); เป็น tension ในเรื่อง harness-vs-model: อย่าผูกตัวเองกับทริคของ model ตัวเดียว แต่ก็อย่านั่งรอ compute เฉยๆ — เดิมพันกับพื้นฐานและ harness ที่ไม่ยึดติดกับ agent ไหน
+- [[bitter-lesson]] — บทเรียนของ Sutton ว่าวิธีทั่วไปที่พึ่ง compute ชนะความรู้ที่คนฝังไว้; พอดแคสต์ Pocock ใช้ถกเรื่อง harness และเปเปอร์ Freehand เอามาชี้ preset ใน harness
 - [[ralph]] — loop ต้นตำรับของ Jeffrey Huntley: while-loop รัน Claude Code ด้วย prompt เดิมซ้ำจนงานเสร็จ; จุดกำเนิดกระแส agentic loop; Pocock แย้งว่าจริงๆ มันคือ AFK agent และมองเป็น queue จะตรงกว่า
 - [[agentic-code-review]] — review code จาก agent ด้วย risk tier, intent/evidence, deterministic CI, AI sensor และ human ownership; Dillon เพิ่ม local Plannotator review ก่อน push พร้อม PR ราว 300–800 บรรทัด แต่การอ่านทุกบรรทัดยังไม่แทน verification
 - [[comprehension-debt]] — ระบบเปลี่ยนไปเร็วจนคนในทีมตามไม่ทัน; ไม่ต้องจำทุกอย่าง แต่ต้องกลับมาทำความเข้าใจส่วนที่ใช้งานได้
@@ -712,7 +714,7 @@
 - [[claude-md]] — CLAUDE.md: system prompt ระดับโปรเจกต์ของ Claude Code; ควรทบทวนเมื่อ model เปลี่ยน ลองลบกฎแล้วเพิ่มกลับจาก failure แต่ไม่เหมารวม hook ที่เป็น security gate กับ behavioral instruction
 - [[code-is-free]] — ธีสิสของ Lopopolo/Ball ว่า implementation ถูกลงจนไม่ใช่คอขวดเดิม; caveat จาก Economy Media/Mario คือ token, review, comprehension, ownership และ maintenance ยังไม่ฟรี
 - [[collaborative-ai-engineering]] — AI engineering แบบทีม เน้น alignment และ shared context; ACE เสนอ team coordination ส่วน DeltaDB เพิ่ม continuous shared worktree กับ provenance ระหว่าง conversation และ code โดย semantic conflict กับ governance ยังต้องแก้ใน workflow
-- [[compaction]] — Summarizing session history to continue ongoing work; distinct from experience retained for future sessions.
+- [[compaction]] — การย่อประวัติใน session เพื่อทำงานเดิมต่อ คนละเรื่องกับความจำข้าม session; Freehand ให้ model ตัด transcript เองแทนการยิงตามเปอร์เซ็นต์ของ window
 - [[context-rot]] — ประสิทธิภาพตกลงเรื่อยๆ เมื่อ context window เต็มขึ้น; รวมถึง "dumb zone" ที่ความจุยังเหลือแต่คุณภาพ active context ตก
 - [[delegation-mindset]] — เปลี่ยนจาก micromanage เป็นมอบหมายงานตามเป้า; ยัด intent ให้ครบตั้งแต่ต้นทาง
 - [[domain-to-ai-translator]] — role วิศวกรที่เน้นแปล business logic ให้เป็น prompt/harness ที่ AI อ่านรู้เรื่อง
@@ -762,7 +764,7 @@
 - [[task-budgets]] — ลิมิต token แบบ advisory ที่ model รับรู้เอง คนละเรื่องกับ max_tokens ที่ตัดจริง
 - [[taste-paradox]] — catch-22: ต้องมี judgement ถึงจะใช้ AI ได้ดี แต่ AI นั่นแหละคือตัวช่วยสร้าง judgement
 - [[team-pulse]] — เรื่อง alignment: ลูป feedback จาก agent กลับมาหาคน ว่าความคืบหน้าและสุขภาพของทีมเป็นยังไง
-- [[terminalbench]] — benchmark วัดความสามารถของ agent ในงานสาย terminal
+- [[terminalbench]] — benchmark งาน terminal; แหล่งเก่าบอก 82+ งาน ส่วน Terminal-Bench 4 ในเปเปอร์ Freehand คือ 63 งานและคะแนนขยับตาม harness กับรุ่น model
 - [[theory-of-constraints]] — หาคอขวดตัวเดียวที่รั้งระบบมากที่สุด แล้วยกมันขึ้นก่อน
 - [[token-billionaire]] — persona ของ Lopopolo: ไม่สนค่า token เอา verification กับความถูกต้องมาก่อน
 - [[token-optimization]] — บีบอัด context/output ที่ระดับ proxy (RTK) หรือระดับ model

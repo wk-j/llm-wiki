@@ -1559,3 +1559,7 @@ Updated: [[addy-osmani]], [[your-coding-agents-made-you-a-manager-osmani]], [[ma
 
 ## [2026-11-17] ingest | Matt Pocock Technology Assessment Prompt
 Ingested the user-provided X screenshot into a Thai source summary and an evidence-based technology assessment concept. Updated Matt Pocock, Agent Experience, and Throwaway Prototyping with reciprocal context. Publication date and permalink are unknown; the screenshot supplies a prompt, not verified XState release information or PoC results.
+
+## [2026-12-04] ingest | Freehand: The Bitter Lesson Comes to Agent Harnesses
+อ่าน arXiv:2612.02442v1 ทั้งฉบับ (HTML และ PDF) แล้วสรุปเป็น [[freehand-bitter-lesson-agent-harnesses]] พร้อมหน้าผลิตภัณฑ์ [[freehand]]. อัปเดต [[bitter-lesson]], [[coding-harness]], [[compaction]], [[terminalbench]], [[microsoft]], [[mini-swe-agent]], [[pi-agent]], [[openai-codex]], [[claude-code]], [[opencode]], index และ hotcache.
+ตัวเลขเป็นผลที่ผู้เขียนรายงาน ไม่ได้รัน benchmark ซ้ำ. ไม่ได้สร้างหน้าผู้เขียนสิบคนเพราะแต่ละชื่อปรากฏครั้งเดียว.
