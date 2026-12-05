@@ -3,8 +3,8 @@ title: pi
 type: entity
 tags: [product, tool, agents, terminal, typescript]
 created: 2026-04-28
-updated: 2026-10-07
-sources: [mario-zechner-pi-agent.md, building-pi-world-of-slop.md, improved-15-llms-harness-changed.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, dillon-mulroy-ships-production-code-he-didnt-write.md, what-is-codemode-armin-ronacher.md]
+updated: 2026-12-04
+sources: [mario-zechner-pi-agent.md, building-pi-world-of-slop.md, improved-15-llms-harness-changed.md, code-isnt-free-mario-zechner-hard-truths-coding-ai.md, dillon-mulroy-ships-production-code-he-didnt-write.md, what-is-codemode-armin-ronacher.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # pi (pi.dev) / ไพ
@@ -61,6 +61,12 @@ Dillon เรียกวิธีนี้ว่าใกล้กับกา�
 
 **ได้อะไร:** Pi ยังรักษา core เล็กกับ context สะอาด แต่ต่อ MCP กับ API ภายในได้โดย model เขียน code เรียกเอง
 
+## ถูกวัดคู่กับ Freehand (2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] audit Pi ว่ายังมี tool สี่ตัว (`read`, `write`, `edit`, `bash`), prefix คงที่ประมาณ 1.2K token, กฎให้ใช้ tool ไฟล์แทน shell, และสรุป context อัตโนมัติเมื่อเหลือที่ใน window อีก 16,384 token. บน model แนวหน้า ผู้เขียนรายงานว่า [[freehand|Freehand]] ได้คะแนนสูงกว่าและถูกกว่า Pi. บนหลายช่อง Pi เองก็สูงกว่า harness ของค่ายเจ้าของ model. ตัวเลขเป็นผลที่ผู้เขียนวัด และรุ่น Pi ที่ปักไว้คือ 0.87.1 หรือ 1.5.2 ตามชุดทดสอบ ไม่ใช่ภาพ Pi 1.0 เรื่อง Codemode ในหน้านี้.
+
+**ได้อะไร:** core เล็กของ Pi ยังมี preset เรื่องวิธีอ่านไฟล์และวิธีจำ. เปเปอร์ชี้ว่าของที่เหลือตรงนั้นยังขยับคะแนนได้บน model แนวหน้า.
+
 ## Fork และการทดลอง harness
 
 [[oh-my-pi|oh-my-pi]] ของ [[can-boluk|Can Bölük]] เป็น fork ที่หยิบ pi มาเป็นฐานสำหรับทดลอง harness แบบ model-agnostic — รวม [[hashline|Hashline]] edit tool และ react-edit-benchmark; ดู [[improved-15-llms-harness-changed]]
@@ -81,3 +87,5 @@ Dillon เรียกวิธีนี้ว่าใกล้กับกา�
 - [[what-is-codemode-armin-ronacher]]
 - [[harness-vs-execution-environment]]
 - [[armin-ronacher]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

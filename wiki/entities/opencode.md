@@ -3,8 +3,8 @@ title: OpenCode
 type: entity
 tags: [ai, tools, cli, coding, harness, open-source]
 created: 2026-04-18
-updated: 2026-09-22
-sources: [alex-ker-harnesses-optimize.md, opencode-tauri-to-electron.md, opencode-desktop-electron-brendonovich.md, opencode-vs-claude-code-morph.md, improved-15-llms-harness-changed.md, opencode-reloaded.md]
+updated: 2026-12-04
+sources: [alex-ker-harnesses-optimize.md, opencode-tauri-to-electron.md, opencode-desktop-electron-brendonovich.md, opencode-vs-claude-code-morph.md, improved-15-llms-harness-changed.md, opencode-reloaded.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # OpenCode
@@ -75,6 +75,10 @@ Desktop app ของ OpenCode ได้ย้ายจาก [[tauri|Tauri]] �
 
 เหตุการณ์นี้ถูกมองว่าเป็น "การเลือกเครื่องมือที่เหมาะสมกับงาน" ไม่ใช่ว่า Tauri ไม่ดี ที่มาหลัก: [[opencode-desktop-electron-brendonovich]] สรุปก่อนหน้า: [[opencode-tauri-to-electron]]
 
+## ถูกวัดในเปเปอร์ Freehand (2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] audit OpenCode v1.19.5 ว่ามี tool ที่เรียกได้ประมาณ 10 ตัว, prefix คงที่ประมาณ 5.2K token, และสั่งให้ใช้ tool เฉพาะมากกว่า shell. บน GPT-6-astra กับ Claude Opus 5.5 ผู้เขียนรายงานว่า [[freehand|Freehand]] ได้คะแนนสูงกว่าและถูกกว่า OpenCode ในสิบช่องที่เทียบ. ตัวอย่างที่เขาเล่าคือ tool อ่านไฟล์ดึง PDF ทั้งฉบับเข้า context ขณะ Freehand แปลงบนดิสก์แล้วเลือกเฉพาะช่วง. ตัวเลขเป็นผลที่ผู้เขียนวัดเอง. รุ่นที่ปักในตารางคะแนนคือ OpenCode 1.19.0.
+
 ## ดูเพิ่ม
 
 - [[claude-code]]
@@ -91,3 +95,5 @@ Desktop app ของ OpenCode ได้ย้ายจาก [[tauri|Tauri]] �
 - [[opencode-reloaded]]
 - [[kit-langton]]
 - [[replayable-state-transformations]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

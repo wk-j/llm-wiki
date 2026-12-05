@@ -3,8 +3,8 @@ title: Microsoft
 type: entity
 tags: [ai, cloud, infrastructure, organizations]
 created: 2026-04-28
-updated: 2026-07-08
-sources: [microsoft-openai-partnership-2026.md, how-perplexity-lost-ai-war.md, how-ai-became-more-expensive-than-workers-it-replaced.md, claude-in-microsoft-foundry.md]
+updated: 2026-12-04
+sources: [microsoft-openai-partnership-2026.md, how-perplexity-lost-ai-war.md, how-ai-became-more-expensive-than-workers-it-replaced.md, claude-in-microsoft-foundry.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # Microsoft / ไมโครซอฟท์
@@ -49,6 +49,10 @@ wiki เก็บเรื่องนี้เป็น source-attributed เ�
 
 สองเรื่องนี้ไม่ขัดกันตรง ๆ: Microsoft คุมค่า tooling ภายในทีมตัวเองได้ ขณะเดียวกันก็ยอมขาย Claude ให้ลูกค้า Azure เพราะมี demand. เป็นตัวอย่างชัดของ [[enterprise-model-deployment|การ deploy โมเดลระดับองค์กร]] และตลาด multi-model บน Azure ที่กล่าวถึงข้างบน.
 
+## Freehand จาก Microsoft Research (2026-12)
+
+Microsoft Research ร่วมกับนักวิจัยจากมหาวิทยาลัยในจีน เผยแพร่ [[freehand|Freehand]] ในเปเปอร์ [[freehand-bitter-lesson-agent-harnesses]]. เป็น harness ที่ให้ model ใช้ bash ตัวเดียว แก้ transcript เอง และเห็นต้นทุนทุกเทิร์น. ผู้เขียนรายงานว่าบน model แนวหน้ามันได้คะแนนสูงกว่าและถูกกว่า Codex, Claude Code, และ Gemini CLI ในชุดทดสอบของเขา. ตัวเลขเป็นผลของผู้เขียน ไม่ได้รันซ้ำในวิกินี้. รหัสอยู่ที่ https://github.com/microsoft/FreeHand.
+
 ## ดูเพิ่ม
 
 - [[openai]]
@@ -61,3 +65,5 @@ wiki เก็บเรื่องนี้เป็น source-attributed เ�
 - [[azure]]
 - [[claude-in-microsoft-foundry]]
 - [[enterprise-model-deployment]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

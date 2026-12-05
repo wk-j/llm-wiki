@@ -3,8 +3,8 @@ title: Compaction
 type: concept
 tags: [ai, context-management, claude-code, productivity]
 created: 2026-04-16
-updated: 2026-11-07
-sources: [Using Claude Code Session Management & 1M Context.md, matt-pocock-dumb-zone-compaction.md, components-of-agent-memory-anthropic.md]
+updated: 2026-12-04
+sources: [Using Claude Code Session Management & 1M Context.md, matt-pocock-dumb-zone-compaction.md, components-of-agent-memory-anthropic.md, freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # Compaction / การย่อประวัติการสนทนา
@@ -55,6 +55,14 @@ Compaction และ `/clear` ทั้งคู่ลดน้ำหนัก�
 
 **ได้อะไร:** เวลาออกแบบระบบต้องตัดสินใจทั้งว่าจะส่งต่องานค้างอย่างไร และจะเก็บบทเรียนใดไว้ใช้กับงานถัดไป
 
+## ให้ model ตัด transcript เอง แทนการยิงตามเปอร์เซ็นต์ (Freehand, 2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] แยกการย่ออัตโนมัติตามเพดาน window ออกจากงานที่ model ทำเอง. Harness ที่เขา audit เช่น Codex, Claude Code, Pi, และ OpenCode เก็บประวัติแบบต่อท้าย แล้วค่อยสรุปเมื่อ context ใกล้เต็ม. [[freehand|Freehand]] เขียนประวัติลง `transcript.json` ให้ model ตัด ย่อ หรือจัดใหม่ผ่าน bash และโชว์ขนาด context กับค่าใช้จ่ายทุกเทิร์นโดยไม่สั่งให้ตัด.
+
+ใน ablation บน GPT-6-astra การถอดวิธีนี้แล้วใส่การสรุปที่ 90% ไม่ขยับคะแนนบน Agents' Last Exam และ Terminal-Bench 4 แต่ทำให้ค่าใช้จ่ายต่องานสูงขึ้น. บนงานสั้นอย่าง AutomationBench model ไม่แตะ history เกือบทุกงาน. บนงานยาวอย่าง Terminal-Bench Science และงาน GUI มันตัดตรงรอยต่อของงานย่อย หรือลบภาพที่ดูจบแล้ว. ตัวเลขเป็นผลที่ผู้เขียนวัดเอง.
+
+**ได้อะไร:** การย่อตามเปอร์เซ็นต์กับให้ model เลือกเองไม่ใช่ปุ่มเดียวกัน. ในเปเปอร์นี้ปุ่มหลังช่วยเรื่องเงินบนงานยาว มากกว่าช่วยเรื่องคะแนน.
+
 ## ดูเพิ่ม
 
 - [[dumb-zone]]
@@ -62,3 +70,5 @@ Compaction และ `/clear` ทั้งคู่ลดน้ำหนัก�
 - [[claude-code-session-management]]
 - [[claude-code]]
 - [[advisor-strategy]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]

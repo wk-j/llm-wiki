@@ -3,8 +3,8 @@ title: The Bitter Lesson
 type: concept
 tags: [ml, ai, compute, scaling, harness]
 created: 2026-06-21
-updated: 2026-08-25
-sources: ["Matt Pocock’s Agentic Engineering Workflow (just copy him).md"]
+updated: 2026-12-04
+sources: ["Matt Pocock’s Agentic Engineering Workflow (just copy him).md", freehand-bitter-lesson-agent-harnesses.md]
 ---
 
 # The Bitter Lesson / บทเรียนอันขมขื่น
@@ -30,6 +30,16 @@ Matt ยอมรับตรง ๆ ว่าเขาอาจกำลัง 
 
 > ได้อะไร: bitter lesson เตือนว่าอย่าฝังตัวกับ trick ที่ผูกกับ model รุ่นเดียว — แต่ก็ไม่ได้แปลว่าให้เลิกทำ harness แล้วรอ compute. ของที่ทนต่อ model upgrade คือ software fundamentals และ harness ที่ไม่ผูกกับ model (ตรงกับ [[facts-first]]: fact ที่ checkต ด้วย exit code รอด model migration ส่วน prose ไม่รอด)
 
+## เอามาใช้กับ preset ใน harness (Freehand, 2026-12)
+
+[[freehand-bitter-lesson-agent-harnesses|เปเปอร์ Freehand]] ของ Microsoft Research ใช้ชื่อบทเรียนนี้กับคนละชั้น. Sutton เดิมพูดถึงวิธีในงานวิจัย ML ที่ฝังความรู้คนไว้ แล้วแพ้วิธีทั่วไปที่อาศัย compute. เปเปอร์นี้พูดถึงของที่ [[coding-harness|harness]] ตรึงไว้ก่อน model เห็นงาน เช่น workflow ใน prompt, ชุด tool, timeout คงที่, และ [[compaction]] ตามเปอร์เซ็นต์ของ context.
+
+ผู้เขียนรายงานว่าของพวกนั้นช่วย model ชั้นรองบน Terminal-Bench 4 แต่บน model แนวหน้าสามตระกูล [[freehand|Freehand]] ซึ่งให้แค่ shell, memory ที่แก้เอง, และ meter ได้คะแนนสูงกว่าและถูกกว่า harness ของค่ายเจ้าของ model. ตัวเลขเป็นผลที่ผู้เขียนวัดเอง. จุดพลิกของครอบครัว GPT-6 ยังอยู่ชิดเกณฑ์สถิติ.
+
+อันนี้ไม่ได้ลบมุมของ Matt. เขากลัวการขัด harness จนลืม fundamentals. เปเปอร์ก็ไม่ได้บอกให้ทิ้ง harness. มันบอกให้เลิกตัดสินแทน model ในเรื่องวิธีแก้งาน เมื่อ model ใช้หลักฐานระหว่างรันได้แล้ว. Permission, sandbox, และงบรวมยังอยู่ที่เครื่องรัน.
+
+**ได้อะไร:** ชื่อเดียวกันชี้สองชั้น. ชั้น model คืออย่ารอ compute อย่างเดียว. ชั้น harness คืออย่าฝัง workflow ของคนไว้ถาวรถ้า model รุ่นใหม่ตัดสินระหว่างงานได้ดีกว่า.
+
 ## ดูเพิ่ม
 
 - [[matt-pocock-agentic-workflow]]
@@ -38,3 +48,6 @@ Matt ยอมรับตรง ๆ ว่าเขาอาจกำลัง 
 - [[harness-engineering]]
 - [[facts-first]]
 - [[verifiability]]
+- [[freehand]]
+- [[freehand-bitter-lesson-agent-harnesses]]
+- [[compaction]]
