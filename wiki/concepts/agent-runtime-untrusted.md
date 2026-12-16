@@ -3,8 +3,8 @@ title: Agent Runtime as Untrusted Component / ตัวรัน agent คือ
 type: concept
 tags: [ai, agents, security, threat-model, apts, architecture]
 created: 2026-04-20
-updated: 2026-10-07
-sources: [owasp-apts.md, Claude Mythos Preview.md, "Introducing Omnigent A Meta-Harness to Combine, Control and Share Your Agents.md", boris-cherny-cut-80-percent-claude-code-prompt.md, ai-native-sdlc-playbook.md, jev-the-ultimate-classification-model.md, what-is-codemode-armin-ronacher.md]
+updated: 2026-12-17
+sources: [owasp-apts.md, Claude Mythos Preview.md, "Introducing Omnigent A Meta-Harness to Combine, Control and Share Your Agents.md", boris-cherny-cut-80-percent-claude-code-prompt.md, ai-native-sdlc-playbook.md, jev-the-ultimate-classification-model.md, what-is-codemode-armin-ronacher.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Agent Runtime as Untrusted Component / ตัวรัน agent คือส่วนที่เชื่อไม่ได้
@@ -93,6 +93,14 @@ Claim นี้ชนกับประโยคเดิมของ APTS ท�
 
 **ได้อะไร:** ใช้ alignment กับ classifier ลดเหตุการณ์ แต่ใช้ architecture จำกัดความเสียหายหากเหตุการณ์ยังหลุดมาได้
 
+## Gemini Titanium: model ที่โจมตีเก่งแต่โดนโจมตียาก
+
+Google ใน [[gemini-titanium-frontier-cyber-defense|ประกาศ Gemini Titanium]] รายงานตัวเลขสองฝั่งของ prompt injection พร้อมกัน ฝั่งรับ [[gemini-titanium|Titanium]] โดน indirect prompt injection สำเร็จแค่ 0.3% (ASR@15 บน Gray Swan IPI Benchmark 2.0) เทียบกับ 2.3% ของ Gemini 4 Neon ฝั่งรุก Titanium สร้าง prompt injection โจมตีระบบ AI ที่มี safeguard ได้สำเร็จ 65.3% บน benchmark ภายใน
+
+สองตัวเลขนี้วัดคนละชุดทดสอบ แต่ภาพรวมชัด ตัวโจมตีกำลังเก่งขึ้นเร็วพอ ๆ กับตัวป้องกัน 0.3% ที่ 15 ครั้งยังไม่ใช่ศูนย์ และ agent ที่ต่อ tool จริงเจอการโจมตีมากกว่า 15 ครั้งได้ง่าย
+
+**ผลคือ:** คะแนนต้าน injection ที่ดีขึ้นเป็นข่าวดี แต่ยังเป็นเหตุผลให้คุมสิทธิ์จากภายนอกต่อ ไม่ใช่เหตุผลให้เลิก
+
 ## Jev ทำ classifier gate ให้เร็วขึ้น แต่ไม่ได้เปลี่ยน trust boundary
 
 ใน [[jev-the-ultimate-classification-model|วิดีโอทดลอง Jev]] [[sam-witteveen|Sam Witteveen]] ใช้ [[jev|Jev]] ตรวจ prompt injection และรายงานว่าตัวอย่างที่ลองทำได้ดี [[system-one-models|System One Model]] แบบนี้น่าสนใจสำหรับ triage เพราะคืน class หรือ probability เร็วโดยไม่ generate ข้อความยาว
@@ -162,3 +170,5 @@ Claim นี้ชนกับประโยคเดิมของ APTS ท�
 - [[system-one-models]]
 - [[harness-vs-execution-environment]]
 - [[codemode]]
+- [[gemini-titanium]]
+- [[vetted-access-cyber-models]]

@@ -3,7 +3,7 @@ title: GPT-6 Cyber
 type: entity
 tags: [ai, models, cybersecurity, ai-safety]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-17
 sources: [introducing-gpt-6-cyber-openai.md]
 ---
 
@@ -17,9 +17,15 @@ sources: [introducing-gpt-6-cyber-openai.md]
 
 กรณีนี้ยังช่วยเติมภาพ [[model-cyber-capability-emergence|ความสามารถด้านไซเบอร์ของ model]] เพราะมีการฝึกเฉพาะทางเพิ่มเติมอย่างชัดเจน ไม่ควรเหมารวมกับกรณีที่ความสามารถเกิดจากการฝึกงานทั่วไปเท่านั้น
 
+## คู่เทียบจาก Google
+
+หนึ่งเดือนต่อมา Google เปิดตัว [[gemini-titanium|Gemini Titanium]] ที่ฝึกเฉพาะทางและคุมผู้ใช้ผ่าน tier คัดกรองเหมือนกัน แต่ประกาศของ Google ไม่มีผลวัดการทำตามขอบเขตงานแบบ honeypot ที่ OpenAI รายงาน ดูการเทียบทั้งสามเจ้าใน [[vetted-access-cyber-models]]
+
 ## See also
 
 - [[introducing-gpt-6-cyber-openai]]
 - [[openai]]
 - [[model-cyber-capability-emergence]]
 - [[agent-runtime-untrusted]]
+- [[gemini-titanium]]
+- [[vetted-access-cyber-models]]

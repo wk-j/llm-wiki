@@ -3,8 +3,8 @@ title: Model Cyber Capability Emergence
 type: concept
 tags: [ai, cybersecurity, emergence, ai-safety, anthropic]
 created: 2026-04-22
-updated: 2026-11-06
-sources: [Claude Mythos Preview.md, framework-frontier-ai-dawning-new-age.md, introducing-gpt-6-cyber-openai.md]
+updated: 2026-12-17
+sources: [Claude Mythos Preview.md, framework-frontier-ai-dawning-new-age.md, introducing-gpt-6-cyber-openai.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Model Cyber Capability Emergence / ความสามารถด้าน cybersecurity ที่เกิดขึ้นเองจากโมเดล
@@ -70,6 +70,12 @@ Opus 4.6 "far better at identifying and fixing vulnerabilities than at exploitin
 
 จึงควรแยกความสามารถที่ติดมากับ model ทั่วไปออกจากผลของการฝึกเฉพาะทาง และไม่ใช้หลักฐานกรณีเดียวสรุปว่า model ทุกตัวจะพัฒนาเหมือนกัน ส่วนคะแนนไม่ออกนอกขอบเขตในห้องทดสอบก็ยังไม่ใช่เหตุให้เลิกจำกัดสิทธิ์ของเครื่องมือ
 
+[[gemini-titanium|Gemini Titanium]] ของ [[google-deepmind|Google DeepMind]] (2026-12-16) เป็นกรณีฝึกเฉพาะทางรายที่สอง Google บอกว่าความสามารถมาจากข้อมูล security คุณภาพสูงและวิธีฝึกใหม่ และระบุชัดว่า reverse engineering, security operations และ AI red teaming เป็นสามความสามารถที่ "not previously trained into Gemini models" ดู [[gemini-titanium-frontier-cyber-defense]]
+
+ตัวอย่างที่เห็นผลของการฝึกเฉพาะ: Mandiant รายงานว่า Titanium สร้างโปรแกรมกลับมาได้ตรงทุก byte เกือบ 99.05% เทียบกับไม่ถึง 1% ของ cyber model ตัวก่อนของ Google ตัวเลขนี้เป็นผลที่ Google รายงานเอง แต่ช่วยยืนยันว่าตอนนี้ lab หลักเลือกฝึกเฉพาะทางเพิ่ม ไม่ได้รอให้ความสามารถโผล่เองอย่างเดียว
+
+**ผลคือ:** ปลายปี 2026 แนวโน้มชัดขึ้นว่าความสามารถไซเบอร์มีสองแหล่งซ้อนกัน คือติดมากับความเก่งทั่วไป แล้วถูกเร่งต่อด้วยการฝึกเฉพาะ ทั้งสองเจ้าที่ฝึกเฉพาะก็คุมผู้ใช้ผ่าน [[vetted-access-cyber-models|การคัดกรองการเข้าถึง]]
+
 ## ได้อะไร
 
 ความสามารถด้านโจมตีอาจเกิดขึ้นแม้ไม่ได้ฝึกแยก และอาจพัฒนาเพิ่มด้วยการฝึกเฉพาะทางอย่าง GPT-6 Cyber สิ่งที่ต้องประเมินจึงมีทั้งความสามารถจริงและวิธีคุมการใช้งาน ตามหลัก [[agent-runtime-untrusted]] ควรจำกัดสิทธิ์ผ่านระบบ ไม่ฝากไว้กับการยับยั้งตัวเองของ model เพียงอย่างเดียว
@@ -86,3 +92,7 @@ Opus 4.6 "far better at identifying and fixing vulnerabilities than at exploitin
 - [[framework-frontier-ai-dawning-new-age]]
 - [[frontier-ai-standards-body]]
 - [[artificial-general-intelligence]]
+- [[gpt-6-cyber]]
+- [[gemini-titanium]]
+- [[vetted-access-cyber-models]]
+- [[ai-vulnerability-discovery]]

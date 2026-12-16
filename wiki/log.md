@@ -1563,3 +1563,9 @@ Ingested the user-provided X screenshot into a Thai source summary and an eviden
 ## [2026-12-04] ingest | Freehand: The Bitter Lesson Comes to Agent Harnesses
 อ่าน arXiv:2612.02442v1 ทั้งฉบับ (HTML และ PDF) แล้วสรุปเป็น [[freehand-bitter-lesson-agent-harnesses]] พร้อมหน้าผลิตภัณฑ์ [[freehand]]. อัปเดต [[bitter-lesson]], [[coding-harness]], [[compaction]], [[terminalbench]], [[microsoft]], [[mini-swe-agent]], [[pi-agent]], [[openai-codex]], [[claude-code]], [[opencode]], index และ hotcache.
 ตัวเลขเป็นผลที่ผู้เขียนรายงาน ไม่ได้รัน benchmark ซ้ำ. ไม่ได้สร้างหน้าผู้เขียนสิบคนเพราะแต่ละชื่อปรากฏครั้งเดียว.
+
+## [2026-12-17] ingest | Gemini Titanium (Google DeepMind)
+Ingest ประกาศ Gemini Titanium ของ Google DeepMind (Raluca Ada Popa, 2026-12-16): model ไซเบอร์ฝั่งป้องกันที่ฝึกเฉพาะทาง เปิดเฉพาะ tier Fairwind Beacon พร้อมผลจาก Chrome/CodeMender, Wiz, Mandiant, SecOps และ benchmark เจ็ดด้าน เพิ่ม concept เทียบการคัดผู้ใช้ของสาม lab และสาย AI หา–พิสูจน์–แก้ช่องโหว่
+Created: [[gemini-titanium-frontier-cyber-defense]], [[gemini-titanium]], [[fairwind-program]], [[codemender]], [[wiz]], [[vetted-access-cyber-models]], [[ai-vulnerability-discovery]]; raw `raw/gemini-titanium-frontier-cyber-defense.md`.
+Updated: [[google-deepmind]], [[google]], [[google-cloud]], [[model-cyber-capability-emergence]], [[gpt-6-cyber]], [[project-glasswing]], [[claude-mythos-preview]], [[agent-runtime-untrusted]], [[benchmark-contamination]], [[introducing-gpt-6-cyber-openai]].
+Caveat: ทุกตัวเลขเป็น vendor-reported หลายชุดเป็น benchmark ภายใน ไม่ได้ถอดค่าจากกราฟ

@@ -4,12 +4,12 @@ title: Hotcache
 
 # Hotcache
 
-Last updated: 2026-12-04 (ingest Freehand bitter-lesson paper)
+Last updated: 2026-12-17 (ingest Gemini Titanium, Google DeepMind)
 
 Read this first each session. **Keep it under ~120 lines**: Recent activity holds the last 5 entries at 2–3 lines each, and the oldest drops off when a new one goes in. Full history lives in `wiki/log.md` and git.
 
 <!-- stats:start -->
-- **Pages:** 164 sources · 318 concepts · 293 entities · 0 analysis
+- **Pages:** 165 sources · 320 concepts · 297 entities · 0 analysis
 <!-- stats:end -->
 
 ## Working fast
@@ -31,6 +31,7 @@ Mostly AI-assisted software engineering, plus a few side clusters.
 - **Tools & people:** Claude Code (Boris Cherny), pi (Mario Zechner, Armin Ronacher, Earendil), OpenCode (Kit Langton), Cursor / Grok Bot (Lauren Tan, pstack), Zed/DeltaDB, Herdr/Omarchy (DHH), Codex, Jev/Typesafe AI, Matt Pocock skills
 - **Process & role:** AI-native SDLC, intent.md / artifact chain, spec-driven development vs facts-first, agentic code review, comprehension debt, wayfinding, engineering role shift, creative ownership, AI work intensification, brain fry, adoption without comprehension
 - **Models & economics:** Fable 5, Opus 4.8 / Opus 5, GPT-5.5 / 5.6 Sol, Kimi K3, benchmarks and contamination, token economics, tokenmaxxing, open-weight models, text watermarking
+- **AI cybersecurity:** Mythos Preview / Glasswing, GPT-6 Cyber, Gemini Titanium / Fairwind Beacon / CodeMender, vetted access for dual-use cyber models, AI vuln discovery → exploit → patch, untrusted agent runtime, OWASP APTS
 - **Side clusters:** photonics / AI data-center stocks, KOSPI liquidation, private banking, defense mechanisms, infinity / Gödel, AI and math research (proof as raw data, career value stack), procedural generation (seed/PRNG, Perlin/fractal noise, density terrain, domain warping; Minecraft, No Man's Sky, Terraria), ʻOumuamua, football (Rashford), UI styles (retro-futurism, Soviet Cosmism, glassmorphism), AI + 3D
 
 ## Standing decisions (not obvious from CLAUDE.md)
@@ -50,8 +51,8 @@ Mostly AI-assisted software engineering, plus a few side clusters.
 
 ## Recent activity (last 5)
 
+- **2026-12-17 ingest** `[[gemini-titanium-frontier-cyber-defense]]` — Google DeepMind's specialised cyber model, Fairwind Beacon tier only ($6/$30 per M tokens); Chromium 140 new vulns via CodeMender, 100+ zero-days in 48h (all vendor-reported, many internal benchmarks). New `[[gemini-titanium]]`, `[[fairwind-program]]`, `[[codemender]]`, `[[wiz]]`, `[[vetted-access-cyber-models]]` (Glasswing vs Daybreak Red vs Beacon), `[[ai-vulnerability-discovery]]`. Mandiant, Gray Swan, Raluca Ada Popa inline only.
 - **2026-12-04 ingest** `[[freehand-bitter-lesson-agent-harnesses]]` + `[[freehand]]` — Microsoft Research: ให้ model ได้ shell, memory ที่แก้เอง, และ meter. บน model แนวหน้าผู้เขียนรายงานว่าสูงกว่า harness ค่ายเจ้าของเฉลี่ย +5.1 จุด และถูกกว่า 49% แต่ model ชั้นรองลำดับกลับด้าน. ตัวเลขเป็นผลของผู้เขียน ไม่ได้รันซ้ำ.
 - **2026-11-17 ingest** `[[matt-pocock-technology-assessment-prompt]]` + `[[evidence-based-technology-assessment]]` — Screenshot prompt: real-app PoC, verification, six assessment criteria. Updated Matt, AX, and prototyping; no permalink, publication date, or actual XState evaluation supplied.
 - **2026-11-15 ingest** `[[all-code-is-slop-except-mine-lauren-tan]]` — Lauren Tan (Grok Bot, AI Engineer talk; user sent only the URL, transcript pulled with `yt-dlp`): turn every agent correction into a lint rule or API change, ban comments, review verification artifacts. New `[[organic-architecture]]`, `[[agent-trust-pyramid]]`, `[[runtime-verification]]`, `[[formal-verification]]`, `[[grok-bot]]`, `[[pstack]]`, `[[lauren-tan]]`. Open conflict: Lauren says most product code needs no deep review; Mario Zechner says read every line of critical code.
 - **2026-11-09 edit** `[[addy-osmani]]` and the coding-agent management pages clarified again: explicit actors, tools, tests, review steps, and decisions instead of vague system descriptions. Rechecked the source and preserved separate agent-memory corrections.
-- **2026-11-09 edit** `[[your-coding-agents-made-you-a-manager-osmani]]` and `[[managing-coding-agents]]` rewritten from the verified full X article in concrete Thai. Clarified eight related additions, corrected earlier-blog provenance, and preserved existing agent-memory edits.

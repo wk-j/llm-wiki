@@ -3,8 +3,8 @@ title: Google
 type: entity
 tags: [technology, search, ai, advertising, organizations]
 created: 2026-07-03
-updated: 2026-08-16
-sources: [how-perplexity-lost-ai-war.md, the-new-software-lifecycle.md]
+updated: 2026-12-17
+sources: [how-perplexity-lost-ai-war.md, the-new-software-lifecycle.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Google
@@ -37,6 +37,12 @@ Whitepaper กับบทความเป็นงานจากผู้ส
 
 **ได้อะไร:** Google ไม่ได้วาง AI coding เป็น autocomplete อย่างเดียว แต่กำลังเสนอกรอบกระบวนการที่ครอบตั้งแต่ requirement, harness/context ไปถึง eval และ deploy
 
+## Gemini Titanium และงาน security ทั้งเครือ
+
+ตอนเปิดตัว [[gemini-titanium|Gemini Titanium]] (2026-12-16) Google ทดสอบ model ไซเบอร์ตัวนี้กับหลายทีมในเครือพร้อมกัน ทีม Chrome ใช้ผ่าน [[codemender|CodeMender]] หาช่องโหว่ใน Chromium, Mandiant ใช้ฝึกเจาะเครือข่ายจำลอง, ทีม Google Security Operations ใช้คัด alert และหาต้นเหตุ ส่วน [[wiz|Wiz]] ใช้ใน Red Agent ดู [[gemini-titanium-frontier-cyber-defense]]
+
+**ได้อะไร:** Google มีทั้ง model, agent และทีม security ของตัวเองเป็นสนามทดสอบ ข้อดีคือได้ข้อมูลจากงานจริง ข้อเสียคือผลส่วนใหญ่มาจากทีมในเครือเดียวกัน
+
 ## See also
 
 - [[perplexity]]
@@ -47,3 +53,5 @@ Whitepaper กับบทความเป็นงานจากผู้ส
 - [[distribution-moat]]
 - [[the-new-software-lifecycle]]
 - [[ai-driven-sdlc]]
+- [[gemini-titanium]]
+- [[wiz]]

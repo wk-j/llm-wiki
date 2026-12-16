@@ -3,8 +3,8 @@ title: Project Glasswing
 type: entity
 tags: [anthropic, cybersecurity, initiative, ai-safety]
 created: 2026-04-22
-updated: 2026-05-29
-sources: [Claude Mythos Preview.md, Piyalitt Ittichaiwong - Opus 4.8 Launch Recap.md]
+updated: 2026-12-17
+sources: [Claude Mythos Preview.md, Piyalitt Ittichaiwong - Opus 4.8 Launch Recap.md, introducing-gpt-6-cyber-openai.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Project Glasswing
@@ -43,6 +43,10 @@ sources: [Claude Mythos Preview.md, Piyalitt Ittichaiwong - Opus 4.8 Launch Reca
 - มี **Cyber Verification Program** สำหรับผู้เชี่ยวชาญด้านความปลอดภัยที่การทำงานที่ถูกกฎหมายของพวกเขาได้รับผลกระทบจากระบบป้องกัน
 - จะมีการเผยแพร่บทวิเคราะห์ทางเทคนิคโดยละเอียดของช่องโหว่ต่างๆ เมื่อได้รับการแพตช์แล้ว
 
+## โครงการคล้ายกันของเจ้าอื่น
+
+ปลายปี 2026 lab อื่นก็ใช้วิธีคัดผู้ใช้แบบเดียวกัน [[openai|OpenAI]] เปิด [[gpt-6-cyber|GPT-6 Cyber]] ให้ลูกค้า Daybreak Red ที่ผ่านอนุมัติ ส่วน [[google-deepmind|Google DeepMind]] เปิด [[gemini-titanium|Gemini Titanium]] ผ่าน tier Fairwind Beacon ของ [[fairwind-program|Fairwind Program]] ดูการเทียบใน [[vetted-access-cyber-models]]
+
 ## ดูเพิ่ม
 
 - [[claude-mythos-preview]]
@@ -50,3 +54,6 @@ sources: [Claude Mythos Preview.md, Piyalitt Ittichaiwong - Opus 4.8 Launch Reca
 - [[anthropic]]
 - [[model-cyber-capability-emergence]]
 - [[agent-runtime-untrusted]]
+- [[fairwind-program]]
+- [[vetted-access-cyber-models]]
+- [[ai-vulnerability-discovery]]

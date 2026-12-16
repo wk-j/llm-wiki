@@ -3,8 +3,8 @@ title: Google Cloud
 type: entity
 tags: [company, cloud, google, ai-platform]
 created: 2026-04-23
-updated: 2026-08-16
-sources: [google-cloud-long-running-agent-patterns.md, Agent Harness Engineering.md, the-new-software-lifecycle.md]
+updated: 2026-12-17
+sources: [google-cloud-long-running-agent-patterns.md, Agent Harness Engineering.md, the-new-software-lifecycle.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Google Cloud
@@ -26,6 +26,10 @@ sources: [google-cloud-long-running-agent-patterns.md, Agent Harness Engineering
 
 **ได้อะไร:** Google Cloud กำลังพยายามรวมวงจร build–eval–deploy ของ agent ให้เป็น workflow เดียวกับ coding agent แทนการแยก prototype กับ production เป็นคนละ stack
 
+## Security: CodeMender และ Fairwind
+
+[[codemender|CodeMender]] (agent หาและแก้ช่องโหว่อัตโนมัติ) อยู่ในหมวด security ของ Google Cloud และจะได้ [[gemini-titanium|Gemini Titanium]] เป็นตัวคิดหลักสำหรับพาร์ตเนอร์ที่ผ่านการคัดกรอง องค์กรที่อยากเข้า [[fairwind-program|Fairwind Program]] สมัครผ่านทีมดูแลบัญชี Google Cloud ดู [[gemini-titanium-frontier-cyber-defense]]
+
 ## ดูเพิ่ม
 
 - [[gemini-enterprise-agent-platform]]
@@ -34,3 +38,5 @@ sources: [google-cloud-long-running-agent-patterns.md, Agent Harness Engineering
 - [[addy-osmani]]
 - [[the-new-software-lifecycle]]
 - [[ai-driven-sdlc]]
+- [[codemender]]
+- [[fairwind-program]]

@@ -3,7 +3,7 @@ title: Claude Mythos Preview
 type: entity
 tags: [ai, models, anthropic, claude, mythos, cybersecurity]
 created: 2026-04-22
-updated: 2026-05-29
+updated: 2026-12-17
 sources: [Claude Mythos Preview.md, Piyalitt Ittichaiwong - Opus 4.8 Launch Recap.md]
 ---
 
@@ -67,3 +67,6 @@ Mythos Preview สามารถค้นหาและใช้ประโ�
 - [[claude-opus-4-7]]
 - [[project-glasswing]]
 - [[model-cyber-capability-emergence]]
+- [[gemini-titanium]]
+- [[vetted-access-cyber-models]]
+- [[ai-vulnerability-discovery]]

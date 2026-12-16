@@ -3,8 +3,8 @@ title: Google DeepMind
 type: entity
 tags: [org, ai, lab, research]
 created: 2026-06-26
-updated: 2026-10-23
-sources: [Self Learning for Agents Clearly Explained.md, framework-frontier-ai-dawning-new-age.md, claude-text-watermarking-squintist.md, never-been-better-time-to-go-into-math-3blue1brown.md]
+updated: 2026-12-17
+sources: [Self Learning for Agents Clearly Explained.md, framework-frontier-ai-dawning-new-age.md, claude-text-watermarking-squintist.md, never-been-better-time-to-go-into-math-3blue1brown.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Google DeepMind / กูเกิล ดีปมายด์
@@ -69,12 +69,23 @@ DeepMind สร้าง [[synthid|SynthID]] — วิธีฝัง signal �
 
 **ได้อะไร:** ผลงานเฉพาะทางที่ดูไม่น่าตื่นเต้นในวันแรก อาจเป็นแค่จุดเริ่มของความสามารถที่ model ทั่วไปทำได้ในไม่กี่ปี
 
+## Gemini Titanium: model ไซเบอร์ที่ให้ใช้เฉพาะคนผ่านการคัดกรอง
+
+วันที่ 2026-12-16 DeepMind เปิดตัว [[gemini-titanium|Gemini Titanium]] model ที่ฝึกเฉพาะงาน cybersecurity ฝั่งป้องกัน ประกาศเขียนโดย Raluca Ada Popa (Distinguished Research Scientist ของ DeepMind) สรุปไว้ใน [[gemini-titanium-frontier-cyber-defense]]
+
+Titanium หาช่องโหว่ เขียน exploit เพื่อพิสูจน์ ทำ pentest เขียน patch แกะ binary ช่วยทีม SecOps และโจมตีระบบ AI เพื่อหาจุดอ่อนได้ ทีม Chrome ใช้ผ่าน [[codemender|CodeMender]] แล้วเจอช่องโหว่ใหม่ใน Chromium 140 จุด ส่วนนักวิจัยภายนอก 5 รายลอง 48 ชั่วโมงเจอ zero-day กว่า 100 จุด (ตัวเลขที่ Google รายงานเอง)
+
+เพราะใช้โจมตีได้ด้วย DeepMind จึงเปิดให้เฉพาะองค์กรที่ผ่าน tier Fairwind Beacon ของ [[fairwind-program|Fairwind Program]] ราคา $6 / $30 ต่อ 1 ล้าน token (input / output)
+
+**ผลคือ:** DeepMind ขยับจากผู้เสนอให้ตรวจ model เสี่ยงก่อนปล่อย มาเป็นผู้ปล่อย model เสี่ยงเองภายใต้การคัดผู้ใช้ ดู [[vetted-access-cyber-models]]
+
 ## แยกให้ออกว่าอะไรคืออะไร
 
 - ผลของ AlphaEvolve เป็นตัวเลขที่แหล่งข่าวอ้าง ต้องกลับไปดูงานวิจัยต้นทางก่อนใช้เป็นหลักฐานแข็ง
 - AGI “อาจมาในอีกไม่กี่ปี” เป็นการคาดการณ์ของ Hassabis
 - โลกที่ทรัพยากรเหลือเฟือเป็นภาพอนาคตที่เขาหวัง ไม่ใช่ผลลัพธ์ที่รับประกันแล้ว
 - Frontier AI Standards Body เป็นแบบร่างของระบบกำกับ ไม่ใช่หน่วยงานที่มีอำนาจอยู่ตอนนี้
+- ตัวเลขของ Gemini Titanium เป็นผลที่ Google และพาร์ตเนอร์รายงานเอง หลายชุดเป็น benchmark ภายใน
 - model geometry ระดับ IMO มาจากความจำของ 3Blue1Brown ในวิดีโอ ไม่ได้ระบุชื่อหรือปีแน่นอน
 
 **ได้อะไร:** อ่านงานของ DeepMind โดยแยก “ผลงานที่ทดลองแล้ว”, “คำคาดการณ์” และ “ข้อเสนอเชิงนโยบาย” ออกจากกัน
@@ -91,3 +102,7 @@ DeepMind สร้าง [[synthid|SynthID]] — วิธีฝัง signal �
 - [[synthid]]
 - [[llm-text-watermarking]]
 - [[never-been-better-time-to-go-into-math-3blue1brown]]
+- [[gemini-titanium]]
+- [[gemini-titanium-frontier-cyber-defense]]
+- [[fairwind-program]]
+- [[codemender]]

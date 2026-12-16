@@ -3,8 +3,8 @@ title: Benchmark Contamination
 type: concept
 tags: [ai, benchmarks, evaluation, coding]
 created: 2026-05-27
-updated: 2026-08-25
-sources: [Piyalitt Ittichaiwong - DeepSWE FrontierSWE Benchmark.md, "https://openai.com/index/introducing-genebench-pro/", framework-frontier-ai-dawning-new-age.md]
+updated: 2026-12-17
+sources: [Piyalitt Ittichaiwong - DeepSWE FrontierSWE Benchmark.md, "https://openai.com/index/introducing-genebench-pro/", framework-frontier-ai-dawning-new-age.md, gemini-titanium-frontier-cyber-defense.md]
 ---
 
 # Benchmark Contamination / การปนเปื้อนของ benchmark
@@ -47,6 +47,14 @@ benchmark อย่าง SWE-Bench สร้างโจทย์โดยเ�
 
 **ผลคือ:** ยิ่ง benchmark มีอำนาจตัดสินการเข้าตลาด benchmark governance ยิ่งสำคัญพอ ๆ กับตัวโจทย์.
 
+## Benchmark ภายในของ Lab: ลับพอ แต่คนนอกตรวจไม่ได้
+
+[[gemini-titanium-frontier-cyber-defense|ประกาศ Gemini Titanium]] ของ Google เป็นตัวอย่างอีกด้านของโจทย์เดียวกัน ผลหลายข้อมาจาก benchmark ภายใน เช่น pentest อัตโนมัติ, Cyber Range Investigation และ AI red teaming สองชุด อีกหลายข้อมาจาก benchmark ที่เพิ่งออก (ExploitBench PLUS, Gray Swan IPI 2.0) ส่วน ExploitBench V8 รุ่นก่อนได้ 100% ไปแล้ว
+
+ชุดภายในเสี่ยงปนเปื้อนน้อยเพราะไม่เคยเผยแพร่ แต่คนนอกตรวจโจทย์ วิธีให้คะแนน หรือคู่เทียบไม่ได้ ส่วน benchmark ที่อิ่มตัวเร็วอย่าง V8 ก็ต้องรีบออกรุ่นใหม่ ตรงกับข้อเสนอให้หมุนชุดทดสอบข้างบน
+
+**ผลคือ:** อ่านคะแนนจาก lab ต้องถามสองข้อ: โจทย์เคยหลุดไหม และมีใครนอก lab ตรวจได้ไหม
+
 ## See also
 
 - [[deepswe]]
@@ -56,3 +64,4 @@ benchmark อย่าง SWE-Bench สร้างโจทย์โดยเ�
 - [[verifiability]]
 - [[frontier-ai-standards-body]]
 - [[framework-frontier-ai-dawning-new-age]]
+- [[gemini-titanium-frontier-cyber-defense]]

@@ -61,3 +61,5 @@ OpenAI รายงานว่าพบช่องโหว่ร้ายแ�
 - [[openai-codex]]
 - [[model-cyber-capability-emergence]]
 - [[agent-runtime-untrusted]]
+- [[vetted-access-cyber-models]]
+- [[gemini-titanium-frontier-cyber-defense]]

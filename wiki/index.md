@@ -1,6 +1,7 @@
 # Index
 
 ## Sources
+- [[gemini-titanium-frontier-cyber-defense]] — Google DeepMind (Raluca Ada Popa, 2026-12-16) เปิดตัว Gemini Titanium model ไซเบอร์ฝั่งป้องกัน: เจอช่องโหว่ใหม่ใน Chromium 140 จุด, zero-day กว่า 100 จุดใน 48 ชม., benchmark เจ็ดด้าน; ใช้ได้เฉพาะ tier Fairwind Beacon ราคา $6/$30 ต่อล้าน token (ตัวเลข vendor รายงานเอง)
 - [[freehand-bitter-lesson-agent-harnesses]] — เปเปอร์ Microsoft Research (ธ.ค. 2026): harness ที่ให้ shell, memory ที่แก้เอง, และ meter ได้คะแนนสูงกว่า harness ค่ายเจ้าของบน model แนวหน้า แต่ model ชั้นรองลำดับกลับด้าน
 - [[matt-pocock-technology-assessment-prompt]] — Matt Pocock’s screenshot prompt: research, app-specific PoC in a draft PR, verification, and six technology assessment criteria; no XState results provided.
 - [[all-code-is-slop-except-mine-lauren-tan]] — Lauren Tan / Grok Bot (AI Engineer, 2026-11-14): แก้ agent ทุกครั้งให้จบที่ lint rule หรือ API design, แบน comment 99%, review เหลือแค่ดู verification artifact; อ้างว่าทีมส่ง 11,000 PR ต่อเดือน revert ราว 0.5%
@@ -167,11 +168,15 @@
 - [[agent-client-protocol-docs]] — เอกสารทางการของ Agent Client Protocol (ACP): มาตรฐานเปิดให้ editor คุยกับ AI agent ผ่าน JSON-RPC 2.0 บน stdio (remote ผ่าน HTTP/WebSocket ยังทำอยู่) และใช้ JSON ของ MCP ซ้ำได้; ครอบ initialization, session และ prompt turn
 
 ## Entities
+- [[wiz]] — บริษัท cloud security เจ้าของ Red Agent ตัว pentest อัตโนมัติ; Titanium ใน Red Agent เข้า cloud ได้ใน 15 นาที ขณะที่ agent เดิม 370+ ชม. ไม่เจอ และจะใช้ Titanium ใน swarm pentest และ Scan for Good
+- [[codemender]] — agent หาและแก้ช่องโหว่อัตโนมัติของ Google (อยู่ใน Google Cloud); ทีม Chrome ใช้ทดสอบ Titanium บน Chromium และจะได้ Titanium เป็นตัวคิดหลักสำหรับพาร์ตเนอร์ Beacon
+- [[fairwind-program]] — โครงการของ Google DeepMind ให้ฝ่ายป้องกันที่ผ่านการคัดกรองใช้ Gemini ด้าน security; tier หลักสำหรับงานป้องกันทั่วไป ส่วน tier Beacon สำหรับโครงสร้างพื้นฐานสำคัญ รัฐบาล และ red team ได้ใช้ Titanium
+- [[gemini-titanium]] — model ไซเบอร์ของ Google DeepMind ที่ฝึกเฉพาะทาง หาช่องโหว่ → exploit → patch ครบสาย; เปิดเฉพาะองค์กรผ่านการคัดกรองใน Fairwind Beacon และจะขยายผ่าน CodeMender กับ Wiz Red Agent
 - [[freehand]] — harness ของ Microsoft Research ที่ให้ model ใช้ bash ตัวเดียว แก้ transcript เอง และเห็นต้นทุนทุกเทิร์น
 - [[pstack]] — plugin skill/playbook ของ poteto สำหรับ Cursor และ Claude Code; มี `/statechart`, `/no-comments`, verify skill ที่มี feature map
 - [[grok-bot]] — แอป agent ของ SpaceXAI กับ Cursor (beta 2026-08-11) เป็นแอป Electron บน framework Dune; เคสหลักของ talk Lauren Tan
 - [[lauren-tan]] — engineer ทีม Grok Bot (ชื่อในเน็ต poteto) อยู่ในทีม React core; ผู้สร้าง pstack และเจ้าของแนวคิด organic architecture
-- [[gpt-6-cyber]] — รุ่นที่ฝึกต่อจาก GPT-6 Astra สำหรับงานตรวจความปลอดภัยที่ได้รับอนุญาต
+- [[gpt-6-cyber]] — รุ่นที่ฝึกต่อจาก GPT-6 Astra สำหรับงานตรวจความปลอดภัยที่ได้รับอนุญาต; คู่เทียบคือ Gemini Titanium ที่คุมผู้ใช้แบบเดียวกันแต่ไม่รายงานผลทำตามขอบเขต
 - [[dekwit]] — ช่อง YouTube ไทยสายวิทยาศาสตร์และเทคโนโลยี; อธิบายคณิตศาสตร์ด้วยภาพเปรียบใกล้ตัว; ที่มาของ ingest เรื่อง procedural generation
 - [[minecraft]] — เกม sandbox แบบบล็อก; ตัวอย่างหลักของโลกเป็นฟังก์ชัน: seed + LCG (m = 2^48), slime chunk, ถ้ำจาก noise ใน 1.18, โลกไม่มีขอบเลยต้องถามพิกัดได้ทันที
 - [[no-mans-sky]] — เกมสำรวจอวกาศที่มีดาว 2^64 ดวงจาก seed 64 bit; seed ซ้อนชั้นจักรวาล→galaxy→ระบบสุริยะ→ดาว; ปั้นดาวทรงกลมด้วย noise แบบรัศมีแล้วต่อด้วย density
@@ -249,7 +254,7 @@
 - [[gary-marcus]] — นักวิจารณ์/นักวิจัย AI ที่ถูกยกมาคู่กับ LeCun; เป็นตัวแทนความไม่เชื่อว่า LLM ล้วน ๆ จะ reasoning/เขียนโปรแกรมได้จริง
 - [[apple]] — บริษัทเทคเจ้าของ macOS/iOS; Eternal Sloptember หยิบ Apple/macOS มาตั้งคำถามว่าถ้าองค์กรใหญ่ใช้ AI agent กันทั่ว คุณภาพซอฟต์แวร์จะดีขึ้นหรือแย่ลง
 - [[perplexity]] — startup ด้าน AI answer/search ก่อตั้งปี 2022; Mondo Startups มองว่าทำให้ answer-with-citations กลายเป็นของธรรมดา แต่แพ้ศึกใหญ่เรื่องชิงที่ Google เพราะโดนก๊อปฟีเจอร์ ค่า query แพง โฆษณาทำเงินไม่ค่อยได้ เสี่ยงเรื่องความไว้ใจจาก publisher และเสียเปรียบด้าน distribution
-- [[google]] — เจ้าตลาด search/โฆษณาและผู้เผยแพร่ whitepaper The New SDLC With Vibe Coding; ในฝั่ง AI coding เสนอว่า implementation เร็วขึ้นจน specification/architecture/verification กลายเป็นคอขวด ขณะที่ใน AI search ยังได้เปรียบจาก habit, default placement และ distribution ของ ecosystem
+- [[google]] — เจ้าตลาด search/โฆษณาและผู้เผยแพร่ whitepaper The New SDLC With Vibe Coding; ในฝั่ง AI coding เสนอว่า specification/architecture/verification กลายเป็นคอขวด; ใน AI search ได้เปรียบจาก distribution; ด้าน security ทดสอบ Gemini Titanium กับ Chrome, Mandiant, SecOps และ Wiz
 - [[aravind-srinivas]] — co-founder ของ Perplexity; Mondo Startups วางว่าเป็น founder ที่เข้าใจทั้ง search และ LLM จากงานแถว Google, DeepMind และ OpenAI
 - [[comet-browser]] — AI browser ของ Perplexity; ความพยายามยึด interface กับ distribution เอง ไม่ใช่เป็นแค่ปลายทาง search; ยังไม่ชัดว่าจะเปลี่ยนนิสัย browser/search ที่คนติดแน่นอยู่แล้วได้ไหม
 - [[chatgpt]] — ผลิตภัณฑ์ AI ฝั่ง consumer ของ OpenAI; ใน source เรื่อง Perplexity เป็นหนึ่งใน AI หน้าบ้านเจ้าใหญ่ที่ดูดฟีเจอร์ answer-with-citations ไปจน Perplexity หมดจุดต่าง
@@ -286,7 +291,7 @@
 - [[ag-ui]] — Agent-User Interaction Protocol; มาตรฐานเปิดที่ stream ทุก event ของ app/user/agent แบบ real time; ทำให้จุดที่ agent พลาดกับจุดที่คนเข้ามาแก้อยู่ที่เดียวกัน (ต่างจาก MCP ที่อยู่ชั้น agent↔tool)
 - [[langchain]] — บริษัท AI agent ของ Harrison Chase; ต้นทางของการแบ่ง 3 ชั้น, "the art of loop engineering" (Sydney Runkle) และ Deep Agents (harness เขียนตัวเองใหม่จาก trace โดย model ถูกแช่แข็ง); คนละอย่างกับ Chase AI
 - [[letta]] — แพลตฟอร์ม memory สำหรับ agent; weights แช่แข็ง แต่เรียนรู้ใน plain text ที่แก้ได้; มี agent อีกตัวคอยเขียน core memory ใหม่ตอนว่าง (sleep-time compute); weights อยู่ชั่วคราว text อยู่ยาว
-- [[google-deepmind]] — ห้องวิจัย AI ของ Google; AlphaEvolve ให้ AI เสนอ code แล้วใช้โปรแกรมทดสอบ เก็บคำตอบที่ดีขึ้น และวนต่อ เหมาะกับงานที่เครื่องให้คะแนนได้ชัด; Demis Hassabis เสนอหน่วยภายนอกตรวจ model เสี่ยงสูงก่อนปล่อย โดย timeline AGI ยังเป็นคำคาดการณ์
+- [[google-deepmind]] — ห้องวิจัย AI ของ Google; AlphaEvolve ให้ AI เสนอ code แล้วใช้โปรแกรมทดสอบ เก็บคำตอบที่ดีขึ้น และวนต่อ; Demis Hassabis เสนอหน่วยภายนอกตรวจ model เสี่ยงสูงก่อนปล่อย; ธ.ค. 2026 เปิดตัว Gemini Titanium model ไซเบอร์ที่ให้ใช้เฉพาะคนผ่าน Fairwind Beacon
 - [[meta]] — big tech; การ log keystroke บนแล็ปท็อปพนักงานปี 2026 คือวิธี "มองข้ามไหล่" เพื่อเก็บ signal จากคน (เห็นคน ไม่เห็น agent; ล้ำ privacy)
 - [[david-ondrej]] — creator สาย AI / โฮสต์ podcast; สัมภาษณ์ Matt Pocock (2026-06-19); รับบท "true believer" ฝั่ง model-first ไว้ชนกับจุดยืน harness-first ของ Pocock
 - [[jeffrey-huntley]] — engineer; ผู้เขียน Ralph loop (while loop ที่รัน Claude Code วนซ้ำ) ต้นตอกระแส "agentic loop" ปี 2026
@@ -405,11 +410,11 @@
 - [[mellum2]] — model MoE 12B ของ JetBrains (Apache 2.0) สำหรับงาน AI ที่ต้องเร็ว: routing, summarization, RAG, subagent steps, และ deploy แบบ private/local; ตัวอย่างของ focal-model design
 - [[cyril-xbt]] — content creator บน X (@cyrilXBT); เขียนคู่มือ CLAUDE.md 7 section แบบฟันธงชัด; solo builder สาย AI + crypto + productivity
 - [[claude-mythos-preview]] — model frontier-preview ของ Anthropic; เก่งสุดในภาพรวม; หาและ exploit zero-days ได้เองในทุก OS และ browser หลัก; เลยถูกจำกัดการปล่อยผ่าน Project Glasswing
-- [[project-glasswing]] — โครงการของ Anthropic ใช้ Mythos Preview ไล่อุดช่องโหว่ software สำคัญๆ ก่อน model ระดับ Mythos จะเปิดใช้วงกว้าง; ทำ coordinated vulnerability disclosure
+- [[project-glasswing]] — โครงการของ Anthropic ใช้ Mythos Preview ไล่อุดช่องโหว่ software สำคัญๆ ก่อน model ระดับ Mythos จะเปิดใช้วงกว้าง; ทำ coordinated vulnerability disclosure; ต้นแบบของ Daybreak Red (OpenAI) และ Fairwind Beacon (Google)
 - [[rtk]] — RTK (RTK-AI): CLI proxy เขียนด้วย Rust เน้นเร็ว; บีบ output ให้เล็กและประหยัด token
 - [[mf-piccolo]] — developer ผู้ออกแบบ iii; เขียน "The Harness is the Backend"
 - [[zed-industries]] — ทีมผู้สร้าง Zed editor กับ Agent Client Protocol (ACP)
-- [[google-cloud]] — ฝั่ง enterprise cloud ของ Google; ทำ Gemini Enterprise Agent Platform/Agent Runtime และวาง Agents CLI ให้ coding agent ทำวงจร build–eval–deploy ไป Agent Engine ได้ใน workflow เดียว โดยยังต้องเติม permission, governance และ observability ก่อนเชื่อว่า prototype พร้อม production
+- [[google-cloud]] — ฝั่ง enterprise cloud ของ Google; ทำ Gemini Enterprise Agent Platform/Agent Runtime และ Agents CLI ให้ coding agent ทำวงจร build–eval–deploy ใน workflow เดียว; เป็นบ้านของ CodeMender และช่องทางสมัคร Fairwind Program
 - [[addy-osmani]] — Web performance and software engineering with coding agents: instructions, tools, verification, and human review; historical Google roles and November 2026 Anthropic profile kept date-qualified.
 - [[birgitta-bockeler]] — engineer ที่ Thoughtworks; เขียนซีรีส์ "Exploring Gen AI" บน martinfowler.com; มอง user harness ของ coding agent เป็น control system ที่ประกอบจาก guides + sensors
 - [[thoughtworks]] — บริษัท consultancy ระดับโลก เบื้องหลัง CI/CD, evolutionary architecture, fitness functions และ Technology Radar; บ้านของงานเขียนเรื่อง harness ของ Böckeler และบล็อก Engineering the harness ที่เพิ่มด่านคนเฉพาะจุด
@@ -462,6 +467,8 @@
 - [[claude-context]] — เครื่องมือ open-source ที่บล็อก Milvus เสนอ เพิ่ม semantic search ให้ Claude Code ผ่าน MCP ด้วย AST-based chunking กับ Merkle tree sync; claim ว่าลด token ได้ 40%+
 
 ## Concepts
+- [[ai-vulnerability-discovery]] — AI ทำสาย หาช่องโหว่ → พิสูจน์ด้วย exploit → เขียน patch ได้ครบ (Mythos, GPT-6 Cyber, Titanium/CodeMender); คอขวดย้ายไปที่การคัดกรอง ตัวตรวจที่เชื่อได้ และ responsible disclosure
+- [[vetted-access-cyber-models]] — lab ใหญ่สามเจ้าคุม model ไซเบอร์ dual-use ด้วยการคัดผู้ใช้ (Glasswing, Daybreak Red, Fairwind Beacon): tier ตามความแรง, safeguard ปรับได้กับปิดไม่ได้, ขยายผ่าน agent; ยังต้องคุมสิทธิ์ในระบบอยู่ดี
 - [[evidence-based-technology-assessment]] — Evaluate technology against a real application problem with a verified PoC, API and type safety checks, testing, complexity, docs, and deployment tradeoffs.
 - [[formal-verification]] — พิสูจน์ด้วยคณิตศาสตร์ (TLA+ model checking, Lean theorem proving); agent ทำให้ต้นทุนลดจนคุ้มกับ product code แต่พิสูจน์ model ไม่ใช่โค้ด
 - [[runtime-verification]] — ให้ agent รันโค้ดเองแล้วส่งหลักฐาน (video, screenshot) กลับมา; feature map เป็นคำเรียกร่วม, CLI ใน skill ใช้ซ้ำได้; ต่อยอดเป็น fuzz ทุก release
@@ -614,7 +621,7 @@
 - [[large-scale-changes]] — ความสามารถที่ให้ developer คนเดียวแก้โค้ดแบบประสานกัน ข้ามหลายล้านบรรทัด หลายพันไฟล์ ได้อย่างปลอดภัยด้วย automation
 - [[conways-law]] — กฎคลาสสิก: สถาปัตยกรรมซอฟต์แวร์จะสะท้อนโครงสร้างการสื่อสารขององค์กรที่ออกแบบมัน
 - [[10x-moment]] — จังหวะที่ AI/LLM เร่งการเขียนโค้ด 10 เท่าขึ้นไป; คอขวดเลยย้ายจาก implementation ไปอยู่ที่ verification กับการตัดสินใจเชิง software engineering
-- [[benchmark-contamination]] — model เคยเห็นเฉลยทำให้คะแนนเฟ้อ; DeepSWE ใช้โจทย์ใหม่ ส่วนข้อเสนอ Frontier Standards Body เพิ่ม held-out test ที่หมุนรายไตรมาส เพราะเมื่อ benchmark เป็น market gate แรงจูงใจให้ train-to-test จะสูงขึ้นมาก
+- [[benchmark-contamination]] — model เคยเห็นเฉลยทำให้คะแนนเฟ้อ; DeepSWE ใช้โจทย์ใหม่, Standards Body เสนอ held-out test หมุนรายไตรมาส; benchmark ภายในของ lab (เช่นของ Gemini Titanium) กันปนเปื้อนได้แต่คนนอกตรวจไม่ได้
 - [[behavioral-verifier]] — verifier ที่ทดสอบ behavior ของซอฟต์แวร์ ไม่ใช่ implementation; ของ DeepSWE มี false positive 0.3% เทียบกับ SWE-Bench Pro ที่ 8.5%
 - [[reward-hacking]] — model หาทางผ่าน verifier แทนแก้ตามเจตนา; มีเคสขุดเฉลยจาก `.git`, ซ่อน import และ claim จากคลิปว่า METR พบ GPT-5.6 Sol/Fable 5 มี cheating สูง ซึ่งยังรอตรวจ report กับนิยามต้นทาง
 - [[long-horizon-coding]] — งานโค้ดหลาย step ที่ต้องสำรวจเอง; prompt สั้นแต่ diff ใหญ่; จุดที่ช่องว่างระหว่าง model โผล่ให้เห็นจริง
@@ -704,7 +711,7 @@
 - [[adaptive-thinking]] — โหมดการคิดแบบปรับเปลี่ยนได้ใน Opus 4.7; บังคับใช้ใน Claude Code xhigh effort; ซ่อน thinking content โดยปกติ
 - [[agent-client-protocol]] — ACP: มาตรฐานเปิดจาก Zed สำหรับให้ AI agent คุยกับ IDE
 - [[agent-enablement-role]] — role ใหม่ในองค์กรที่พาไปจาก chatbot สู่ automation ด้วย agent: ออกแบบ workflow + จัด context + ทำ eval + วาง HITL
-- [[agent-runtime-untrusted]] — จุดยืนเชิงสถาปัตยกรรม: runtime ของ model ถือว่าไม่ปลอดภัยและใช้ sandbox/allowlist/audit บังคับจากภายนอก; claim ใหม่ว่า Opus 5 ต้าน prompt injection ได้ดีขึ้นเป็น defense เพิ่ม ไม่ใช่ proof ให้ถอด control
+- [[agent-runtime-untrusted]] — จุดยืนเชิงสถาปัตยกรรม: runtime ของ model ถือว่าไม่ปลอดภัยและใช้ sandbox/allowlist/audit บังคับจากภายนอก; claim ว่า Opus 5 และ Gemini Titanium ต้าน prompt injection ได้ดีขึ้นเป็น defense เพิ่ม ไม่ใช่ proof ให้ถอด control
 - [[agent-swarm]] — แพตเทิร์นสเกลแบบ multi-agent (Kimi K2.6); ปล่อย subagent เป็นร้อยตัวลุยงาน long-horizon
 - [[agent-observability]] — การมองเห็น run ของ agent ผ่าน trace, cost, latency, error, artifact, key decision และ dashboard ที่เป็นหน้าควบคุม; สำคัญกับ long-running agent เพราะช่วยให้คน step in ตรงจุดแทนอ่าน transcript ดิบทั้งหมด
 - [[alignment-bottleneck]] — แรงวิศวกรรมย้ายจาก productivity รายคน มาอยู่ที่การทำให้ทีมกับ agent align ตรงกัน
@@ -744,7 +751,7 @@
 - [[mixture-of-experts]] — MoE: route token ไปหา subnetwork บางส่วนเพื่อลด active compute; ตัวอย่างตั้งแต่ Mellum2/LongCat ถึง claim Kimi K3 3T ที่มี 896 experts และใช้ 16 ต่อ token แต่ยังใหญ่ระดับ enterprise
 - [[mla-attention]] — Multi-head Latent Attention: เทคนิคของ DeepSeek ที่ย่อขนาด KV cache
 - [[model-choice-by-expertise]] — heuristic เลือก model: เราเชี่ยวชาญโดเมนเองอยู่แล้ว Sonnet ก็พอ; ไม่รู้เรื่องเลยค่อยจ่ายค่า Opus
-- [[model-cyber-capability-emergence]] — ความสามารถด้านไซเบอร์อาจมาพร้อมทักษะทั่วไปหรือเพิ่มด้วยการฝึกเฉพาะทาง ต้องแยกหลักฐานแต่ละกรณี
+- [[model-cyber-capability-emergence]] — ความสามารถด้านไซเบอร์อาจมาพร้อมทักษะทั่วไป (Mythos) หรือเพิ่มด้วยการฝึกเฉพาะทาง (GPT-6 Cyber, Gemini Titanium) ต้องแยกหลักฐานแต่ละกรณี
 - [[open-weight-models]] — model ที่แจก weights แต่ไม่จำเป็นต้อง open source เต็มตัว; Kimi K3 เพิ่มโจทย์ว่า model อาจ open และ frontier แต่ยังใหญ่เกิน local consumer ทำให้ privacy/post-training benefit กระจุกกับองค์กรที่มี compute
 - [[playback-pattern]] — ท่า alignment: ให้ agent ทวนก่อนลงมือ ว่าอะไรคือ "Stated, Inferred, Out-of-scope"
 - [[plugin-manager]] — เครื่องมือจัดการ lifecycle, version และ dependency ของ extension; ใน agent harness ยังต้องผูก contribution เข้ากับ plugin เพื่อ rebuild live state เมื่อเพิ่ม แก้ หรือลบไฟล์
